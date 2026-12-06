@@ -29,7 +29,6 @@
 <nav class="desktop-nav" aria-label="Navegação principal">
       <ul>
         <li><a href="./index.html"><img src="./img/Untitled.png" style="height: 19px;padding: 0px;margin-top: -6px;" alt="Página inicial"></a></li>
-        <li><a href="./Agenda.html">Programação</a></li>
         <li><a href="./Contactos.html">Como participar</a></li>
         <li><a href="./Perguntas.html">Perguntas Frequentes</a></li>
       </ul>
@@ -52,7 +51,6 @@
         <button class="close-btn" id="close-btn" aria-label="Fechar menu">&times;</button>
         <ul>
           <li><a href="./index.html"><img src="./img/Header.webp" style="height: 180px; margin-bottom: -20px;" alt="Página inicial"></a></li>
-          <li><a href="./Agenda.html" class="BurgerText">Programação</a></li>
           <li><a href="./Contactos.html" class="BurgerText">Como participar</a></li>
           <li><a href="./Perguntas.html" class="BurgerText">Perguntas Frequentes</a></li>
         </ul>
@@ -62,11 +60,6 @@
     <main class="w3-row-padding w3-container Acompanhamento pads" style="padding-top: 110px !important;">
       <div class="container-smooth t-body">
         <h1 class="w3-center t-h1 mb-5 text-accent">Como Participar</h1>
-        <h2 class="t-h2 text-brand">Encontros em grupo</h2>
-        <p class="my-justify t-body indent-1">O trabalho desenvolve-se em pequenos grupos de até seis participantes, durante 3horas num ambiente que dá espaço à aprendizagem, à experimentação, à partilha e à descoberta individual.</p>
-        <p class="my-justify t-body indent-1">Os temas de exploração vão variando ao longo do tempo, adere à nossa mailing list para os receberes mensalmente.</p>
-        <p class="my-justify t-body indent-1">Podes frequentar o Atelier regularmente ou apenas nalgum mês específico (acresce 20€ à mensalidade de 65€ por 4 sessões).</p>
-        <p class="my-justify t-body indent-1">Se gostarias de participar, escreve-me para saberes mais sobre os próximos encontros.</p>
         <h3 class="t-h3 text-brand">Gostarias de criar um grupo com amig@s?</h3>
         <p class="my-justify t-body indent-1">Se tens amig@s com quem gostarias de partilhar esta experiência, podem criar o vosso próprio grupo, e entrar em contacto comigo. Podemos conversar sobre os vossos interesses e combinar um horário, de acordo com a disponibilidade.</p>
         <h2 class="t-h2 text-brand">Consultoria individual</h2>
@@ -84,8 +77,7 @@
           <label style="text-align:left;">Telefone (se preferires que te ligue)<input type="tel" name="telefone"></label>
           <fieldset class="form-toggle" style="text-align:center;">
             <legend style="color:#472410;">Em que estás interessado?</legend>
-            <label><input type="radio" name="tipo_contacto" value="Participar nos encontros em grupo" required> Participar nos encontros em grupo</label>
-            <label><input type="radio" name="tipo_contacto" value="Criar um grupo com amigos"> Criar um grupo com amigos</label>
+            <label><input type="radio" name="tipo_contacto" value="Criar um grupo com amigos" required> Criar um grupo com amigos</label>
             <label><input type="radio" name="tipo_contacto" value="Marcar uma sessão individual"> Marcar uma sessão individual</label>
             <label><input type="radio" name="tipo_contacto" value="Pedir informações"> Pedir informações</label>
             <label><input type="radio" name="tipo_contacto" value="Aderir à mailing list"> Aderir à mailing list</label>
@@ -94,14 +86,12 @@
             <label style="text-align:left;">O que te trouxe aqui *<textarea name="motivo" rows="5"></textarea></label>
             <label style="text-align:left;">Melhor horário para ti *<input type="text" name="horario"></label>
           </div>
-          <fieldset id="groupFields" class="form-toggle" hidden>
-            <legend style="color:#472410;">A que grupo queres aderir?</legend>
-            <label><input type="checkbox" name="grupos[]" value="Lua Nova"> Lua Nova</label>
-            <label><input type="checkbox" name="grupos[]" value="Círculo de Mulheres"> Círculo de Mulheres</label>
-          </fieldset>
+          <div id="messageFields" hidden>
+            <label style="text-align:left;">Mensagem *<textarea name="mensagem" rows="5"></textarea></label>
+          </div>
           <label id="mailingListOptIn" class="gdpr">
             <input class="contact-box" type="checkbox" name="mailing_list" value="Sim" style="margin:0px;">
-            <span>Quero receber por email a energia da Lua Nova e novidades do Atelier da Consciência</span>
+            <span>Quero receber por email a programação e as novidades do Atelier da Consciência.</span>
           </label>
           <label class="gdpr">
             <input class="contact-boxy" type="checkbox" name="gdpr_consent" required style="margin:0px;">
@@ -127,22 +117,23 @@
       const mailingList = contactForm.elements.mailing_list;
       const mailingListOptIn = document.getElementById("mailingListOptIn");
       const individualFields = document.getElementById("individualFields");
-      const groupFields = document.getElementById("groupFields");
+      const messageFields = document.getElementById("messageFields");
       const interestOptions = contactForm.querySelectorAll('input[name="tipo_contacto"]');
 
       function updateContactForm() {
         const selected = contactForm.querySelector('input[name="tipo_contacto"]:checked');
         const isMailingList = selected && selected.value === "Aderir à mailing list";
         const isIndividual = selected && selected.value === "Marcar uma sessão individual";
-        const isGroup = selected && selected.value === "Participar nos encontros em grupo";
+        const needsMessage = selected && (selected.value === "Pedir informações" || selected.value === "Criar um grupo com amigos");
         mailingListOptIn.hidden = Boolean(isMailingList);
         individualFields.hidden = !isIndividual;
         individualFields.querySelectorAll("input, textarea").forEach((field) => {
           field.disabled = !isIndividual;
           field.required = Boolean(isIndividual);
         });
-        groupFields.hidden = !isGroup;
-        groupFields.disabled = !isGroup;
+        messageFields.hidden = !needsMessage;
+        messageFields.querySelector("textarea").disabled = !needsMessage;
+        messageFields.querySelector("textarea").required = Boolean(needsMessage);
         if (isMailingList) mailingList.checked = true;
         contactForm.elements.subject.value = selected ? "Pedido: " + selected.value : "Novo contacto via site";
       }
