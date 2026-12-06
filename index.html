@@ -25,6 +25,8 @@
     .home-editorial .home-split img { width: 35%; height: auto; border-radius: 16px; }
     .home-editorial .home-candle { width: 35%; position: relative; align-self: stretch; }
     .home-editorial .home-candle img { position: absolute; width: 100%; height: 100%; object-fit: cover; }
+    .home-editorial .home-topics-title { position: relative; display: inline-block; background: #A67C52; padding: 0.15rem 0.45rem; margin: 0 0 1.15rem -4rem; }
+    .home-editorial .home-candle + .home-split-copy { padding-top: 10px; }
     .home-editorial .home-split-copy { flex: 1; min-width: 0; }
     .home-editorial .home-topic { margin-bottom: 1rem; text-indent: 0; }
     .home-editorial .home-link { display: inline-block; margin-top: 1rem; }
@@ -34,6 +36,8 @@
       .home-editorial .home-split img { width: min(282px, 85%); }
       .home-editorial .home-candle { width: min(282px, 85%); align-self: center; }
       .home-editorial .home-candle img { position: static; width: 100%; height: auto; }
+      .home-editorial .home-topics-title { display: block; margin-left: 0; text-align: center; }
+      .home-editorial .home-candle + .home-split-copy { padding-top: 0; }
       .home-editorial .home-about img { order: -1; }
     }
     .home-editorial .home-about img { width: min(192px, 85%); }
@@ -119,27 +123,23 @@ p {
   class="img-fluid d-block mx-auto headertext-img">
   </div>
       <div class="home-editorial t-body pt-5 pb-5">
-        <p class="my-justify indent-1">O Atelier da Consciência é um espaço de prática regular de desenvolvimento pessoal onde o conhecimento, a intuição e o trabalho energético se cruzam de forma prática.</p>
-        <p class="my-justify indent-1">Tal como num atelier de arte, existe um lugar, uma regularidade e uma forma de trabalhar, mas os projetos que ali se desenvolvem vão mudando.</p>
-        <p class="my-justify indent-1">É um espaço para aprofundarmos o conhecimento de quem somos, desenvolvermos capacidades e ferramentas, explorarmos novas perspetivas e descobrirmos outras possibilidades de ser e viver.</p>
-        <p class="my-justify indent-1">Com profundidade, curiosidade e prazer.</p>
+        <p class="my-justify indent-1">O Atelier da Consciência é um espaço de prática regular de desenvolvimento pessoal onde o conhecimento, a intuição e o trabalho energético se cruzam de forma prática. Tal como num atelier de arte, existe um lugar, uma regularidade e uma forma de trabalhar, mas os projetos que ali se desenvolvem vão mudando. É um espaço para aprofundarmos o conhecimento de quem somos, desenvolvermos capacidades e ferramentas, explorarmos novas perspetivas e descobrirmos outras possibilidades de ser e viver.</p>
 
         <div class="home-split">
           <div class="home-candle"><img src="./img/Candle.webp" alt="Vela acesa" loading="lazy"></div>
           <div class="home-split-copy">
-            <h2 class="t-h2 text-accent">O que vamos explorar?</h2>
-            <p class="home-topic">O nosso funcionamento — Compreender a mente, as emoções, as necessidades sensoriais e as particularidades de cada um de nós.</p>
-            <p class="home-topic">A dimensão energética — Conhecer a nossa dimensão energética e aprender diferentes práticas de trabalho energético.</p>
-            <p class="home-topic">Linguagens e sistemas simbólicos — Explorar os chakras, os quatro elementos, os Anjos, a astrologia, o Xamanismo, as cartas ou o Tarot como recursos de autoconhecimento.</p>
-            <p class="home-topic">Sensibilidade, perceção e intuição — Desenvolver, regular e contextualizar a nossa sensibilidade, aprofundando a nossa capacidade de perceção e intuição.</p>
-            <p class="home-topic">Arte, criatividade e expressão — Recorrer à criatividade, à imaginação e à expressão artística como formas de exploração pessoal.</p>
-            <p class="home-topic">Na vida real — Descobrir novas formas de cuidar de nós, de fazer escolhas, de nos relacionarmos e de desfrutarmos da vida.</p>
+            <h2 class="t-h2 text-accent home-topics-title">O que vamos explorar?</h2>
+            <p class="home-topic">O nosso funcionamento: Compreender a mente, as emoções, as necessidades sensoriais e as particularidades de cada um de nós.</p>
+            <p class="home-topic">A dimensão energética: Conhecer a nossa dimensão energética e aprender diferentes práticas de trabalho energético.</p>
+            <p class="home-topic">Linguagens e sistemas simbólicos: Explorar os chakras, os quatro elementos, os Anjos, a astrologia, o Xamanismo, as cartas ou o Tarot como recursos de autoconhecimento.</p>
+            <p class="home-topic">Sensibilidade, perceção e intuição: Desenvolver, regular e contextualizar a nossa sensibilidade, aprofundando a nossa capacidade de perceção e intuição.</p>
+            <p class="home-topic">Arte, criatividade e expressão: Recorrer à criatividade, à imaginação e à expressão artística como formas de exploração pessoal.</p>
+            <p class="home-topic">Na vida real: Descobrir novas formas de cuidar de nós, de fazer escolhas, de nos relacionarmos e de desfrutarmos da vida.</p>
           </div>
         </div>
 
-        <p class="my-justify indent-1">Os temas são pontos de partida para o desenvolvimento pessoal, não necessariamente propostas de formação nessas áreas.</p>
-        <p class="my-justify indent-1">Em cada encontro, o conhecimento cruza-se com a experiência. Podemos recorrer a momentos de aprendizagem e reflexão, meditações guiadas, práticas energéticas, vivências, expressão criativa e propostas de trabalho prático.</p>
-        <p class="home-center"><a href="#" class="link-accent home-link">Como participar</a></p>
+        <p class="my-justify indent-1">Os temas são pontos de partida para o desenvolvimento pessoal, não necessariamente propostas de formação nessas áreas. Em cada encontro, o conhecimento cruza-se com a experiência. Podemos recorrer a momentos de aprendizagem e reflexão, meditações guiadas, práticas energéticas, vivências, expressão criativa e propostas de trabalho prático.</p>
+        <p class="home-center"><a href="#" class="link-accent home-link FontSizeTop">Como participar</a></p>
 
         <div class="home-split home-about">
           <div class="home-split-copy">
@@ -148,8 +148,7 @@ p {
             <p class="my-justify indent-1">Gosto de estabelecer relações entre universos aparentemente distintos e de tornar compreensível aquilo que parece complexo. É desse encontro entre os meus diferentes interesses, a minha experiência e a minha intuição que nasce o Atelier da Consciência.</p>
             <p class="my-justify indent-1">Oriento o meu trabalho através de cinco princípios fundamentais:</p>
             <p class="home-center">Curiosidade · Profundidade · Expansão · Experiência · Continuidade</p>
-            <p class="my-justify indent-1">Foi através dos animais que descobri o trabalho energético, uma vertente que continuo a desenvolver através das Leituras de Aura para Animais.</p>
-            <p class="home-center"><a href="./animais/" class="link-accent animal-link home-link">Conhece este trabalho aqui.</a></p>
+            <p class="my-justify indent-1">Foi através dos animais que descobri o trabalho energético, uma vertente que continuo a desenvolver através das <a href="./animais/" class="link-accent animal-link">Leituras de Aura para Animais</a>.</p>
           </div>
           <img src="./img/FundadoraAtelier.webp" alt="Catarina Português" loading="lazy">
         </div>
@@ -296,16 +295,10 @@ p {
           <span class="visually-hidden">Seguinte</span>
         </button>
       </div>
-      <div class="home-editorial home-center t-body" style="padding: 2rem 0;">
-        <h2 class="t-h2 text-accent">Vamos mantendo o contacto?</h2>
-        <p>Recebe informações sobre as próximas novidades e temas que vamos trabalhar no Atelier da Consciência.</p>
-        <a href="./Contactos.html?tipo=mailing-list" class="link-accent home-link">Aderir à mailing list</a>
+      <div class="home-editorial t-body" style="padding: 2rem 0; text-align: center;">
+        <p class="home-center">Recebe informações sobre as próximas novidades e temas que vamos trabalhar no Atelier da Consciência.</p>
+        <a href="./Contactos.html?tipo=mailing-list" class="link-accent home-link FontSizeTop">Aderir à mailing list</a>
       </div>
-	  	    <div class="col-12 plan-break padsIndex">
-    <p class="my-justify t-body indent-1" style="font-size: 12px;">
-   O trabalho desenvolvido no Atelier da Consciência enquadra-se na área do desenvolvimento pessoal e energético, não substituindo acompanhamento médico ou psicológico quando necessário.
-    </p>
-  </div>
       </div>
     </section>
   </main>
@@ -316,7 +309,7 @@ p {
         <ul class="footer-links">          
           <li><strong>Atelier da Consciência</strong></li>
           <li>@atelierdaconsciencia.pt</li>
-          <li><a href="./animais/">Leituras de Aura para Animais</a></li>
+          <li><a href="./animais/" class="animal-link">Leituras de Aura para Animais</a></li>
         </ul>
 		
       <p class="footer-support" style="text-align:center;">
