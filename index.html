@@ -18,7 +18,21 @@
 <link rel="preload" href="css/fonts/Muli-Regular.woff2" as="font" type="font/woff2">
 <link rel="preload" href="css/fonts/Muli-SemiBold.woff2" as="font" type="font/woff2">
 <link rel="preload" href="css/fonts/Muli-Bold.woff2" as="font" type="font/woff2">
-<style>
+  <style>
+    .home-editorial { width: 100%; margin: 0 auto; }
+    .home-editorial p { font-size: var(--ts-body); line-height: var(--lh-body); margin: 0 0 1.35rem; }
+    .home-editorial .home-split { display: flex; gap: 2rem; align-items: center; margin: 4rem 0; }
+    .home-editorial .home-split img { width: 35%; height: auto; border-radius: 16px; }
+    .home-editorial .home-split-copy { flex: 1; min-width: 0; }
+    .home-editorial .home-topic { margin-bottom: 1rem; text-indent: 0; }
+    .home-editorial .home-link { display: inline-block; margin-top: 1rem; }
+    .home-editorial .home-center { text-align: center; }
+    @media (max-width: 928px) {
+      .home-editorial .home-split { flex-direction: column; }
+      .home-editorial .home-split img { width: min(282px, 85%); }
+      .home-editorial .home-about img { order: -1; }
+    }
+    .home-editorial .home-about img { width: min(192px, 85%); }
 p {
     font-size: 1.4em;
     margin: 0px 0 0;
@@ -100,80 +114,43 @@ p {
       <img src="./img/Atelier.webp" alt="Candle" 
   class="img-fluid d-block mx-auto headertext-img">
   </div>
-  	  <div class="w3-row mediaRow pt-5 pb-5" >
-        <div class="w3-col"> 
-	    <div class="col-12 plan-break">
-    <p class="my-justify t-body indent-1">
-        O Atelier da Consciência é um espaço onde podes parar, olhar com mais clareza para aquilo que estás a viver e encontrar formas mais conscientes de cuidar de ti e construir a tua vida.
-    </p>
-  </div>
-	    <div class="col-12 plan-break">
-    <p class="my-justify t-body indent-1">
-      Podes fazê-lo através da <a href="./ConsultoriaTerapeutica.html" class="link-accent">Consultoria Terapêutica</a>, num acompanhamento construído a partir daquilo que estás a viver, ou escolher <a href="./Caminho.html" class="link-accent">no Caminho</a> uma área específica que queiras trabalhar. É também no Caminho que encontras, nesta fase, as propostas de aprendizagem, formações e iniciações.
-    </p>
-  </div>
-	    <div class="col-12 plan-break">
-    <p class="my-justify t-body indent-1">
-      Podes participar num <a href="./Percursos.html" class="link-accent">Percurso</a>, para em quatro encontros, ao longo de um mês, trabalhar um tema, ou num <a href="./Passos.html" class="link-accent">Passo</a>, uma proposta pontual para conhecer, explorar ou experimentar algo específico.
-    </p>
-  </div>
-	    <div class="col-12 plan-break">
-    <p class="my-justify t-body indent-1">
-		Podes também recorrer às <a href="./Terapias.html" class="link-accent">Técnicas terapêuticas</a> de forma independente ou participar na <a href="./MeditacaoLuaNova.html" class="link-accent">Meditação da Lua Nova</a>, um encontro mensal dedicado a cuidar, alinhar e preparar a tua energia para o ciclo lunar que começa.
-    </p>
-	<p class="my-justify t-body indent-1">
-       Seja qual for a forma que escolheres, o trabalho parte sempre da tua realidade, das tuas necessidades e do momento em que estás.
-    </p>
-	<p class="my-justify t-body indent-1">
-       Olha para ti como um todo: corpo, mente, emoções, energia e vida prática, porque aquilo que vivemos raramente pertence a uma única parte de nós.
-    </p>
-	<p class="my-justify t-body indent-1">
-       A intenção é que aquilo que vais compreendendo não fique apenas na mente, mas que se traduza na forma como vives, escolhes, te relacionas e te posicionas no mundo.
-    </p>
-  </div>
-  </div>
-      </div>
-      </div>
-</section>
+      <div class="home-editorial t-body pt-5 pb-5">
+        <p class="my-justify indent-1">O Atelier da Consciência é um espaço de prática regular de desenvolvimento pessoal onde o conhecimento, a intuição e o trabalho energético se cruzam de forma prática.</p>
+        <p class="my-justify indent-1">Tal como num atelier de arte, existe um lugar, uma regularidade e uma forma de trabalhar, mas os projetos que ali se desenvolvem vão mudando.</p>
+        <p class="my-justify indent-1">É um espaço para aprofundarmos o conhecimento de quem somos, desenvolvermos capacidades e ferramentas, explorarmos novas perspetivas e descobrirmos outras possibilidades de ser e viver.</p>
+        <p class="my-justify indent-1">Com profundidade, curiosidade e prazer.</p>
 
-
-  <!-- ===================== Fotografia ===================== -->
-  
-<section class="container-fluid padsIndex">
-  <div class="container-smooth  pt-5 pb-2"  style="border-top:1px solid rgba(71,36,16,0.12);">
-  	  <div class="w3-row mediaRow mediaRow--founder">
-	         <div class="w3-col m2 w3-center imageIndex ">
-          <img src="./img/FundadoraAtelier.webp" alt="Catarina Português" class="w3-image images founder-portrait" style=" margin-top: 0px;">
+        <div class="home-split">
+          <img src="./img/Candle.webp" alt="Vela acesa" loading="lazy">
+          <div class="home-split-copy">
+            <h2 class="t-h2 text-accent">O que vamos explorar?</h2>
+            <p class="home-topic">O nosso funcionamento — Compreender a mente, as emoções, as necessidades sensoriais e as particularidades de cada um de nós.</p>
+            <p class="home-topic">A dimensão energética — Conhecer a nossa dimensão energética e aprender diferentes práticas de trabalho energético.</p>
+            <p class="home-topic">Linguagens e sistemas simbólicos — Explorar os chakras, os quatro elementos, os Anjos, a astrologia, o Xamanismo, as cartas ou o Tarot como recursos de autoconhecimento.</p>
+            <p class="home-topic">Sensibilidade, perceção e intuição — Desenvolver, regular e contextualizar a nossa sensibilidade, aprofundando a nossa capacidade de perceção e intuição.</p>
+            <p class="home-topic">Arte, criatividade e expressão — Recorrer à criatividade, à imaginação e à expressão artística como formas de exploração pessoal.</p>
+            <p class="home-topic">Na vida real — Descobrir novas formas de cuidar de nós, de fazer escolhas, de nos relacionarmos e de desfrutarmos da vida.</p>
+          </div>
         </div>
-        <div class="w3-col"> 
-	    <div class="col-12 plan-break" style="margin-top:10px;">
-    <p class="my-justify t-body founder-identity">
-        <strong>Catarina Português</strong>
-    </p>
-  </div>
-	    <div class="col-12 plan-break" style="margin-top:10px;">
-    <p class="my-justify t-body founder-identity">
-      Fundadora do Atelier da Consciência
-    </p>
-  </div>
-	    <div class="col-12 plan-break" style="margin-top:10px;">
-    <p class="my-justify t-body indent-1">
-      Acompanho processos de transformação pessoal através de consultoria terapêutica e trabalho energético.
-    </p>
-  </div>
-	    <div class="col-12 plan-break">
-    <p class="my-justify t-body indent-1" style="margin-top:10px;">
-      No meu trabalho procuro ir ao essencial, compreender o que está realmente a acontecer e transformar essa compreensão em mudanças concretas na vida real. Gosto de descomplicar, organizar e encontrar soluções ajustadas a cada pessoa, sem fórmulas prontas.
-    </p>
-  </div>
-	    <div class="col-12 plan-break">
-    <p class="my-justify t-body indent-1" style="margin-top:10px;">
-      Trabalho com clareza, profundidade e respeito pela autonomia de quem acompanho, integrando diferentes dimensões da pessoa sempre que isso faz sentido.
-    </p>
-  </div>
-  </div>
+
+        <p class="my-justify indent-1">Os temas são pontos de partida para o desenvolvimento pessoal, não necessariamente propostas de formação nessas áreas.</p>
+        <p class="my-justify indent-1">Em cada encontro, o conhecimento cruza-se com a experiência. Podemos recorrer a momentos de aprendizagem e reflexão, meditações guiadas, práticas energéticas, vivências, expressão criativa e propostas de trabalho prático.</p>
+        <p class="home-center"><a href="#" class="link-accent home-link">Como participar</a></p>
+
+        <div class="home-split home-about">
+          <div class="home-split-copy">
+            <h2 class="t-h2 text-accent">Sobre mim</h2>
+            <p class="my-justify indent-1">Sou licenciada em Biologia e fascinam-me o funcionamento do ser humano, a natureza, a arte, a imaginação, a consciência e a dimensão energética da vida.</p>
+            <p class="my-justify indent-1">Gosto de estabelecer relações entre universos aparentemente distintos e de tornar compreensível aquilo que parece complexo. É desse encontro entre os meus diferentes interesses, a minha experiência e a minha intuição que nasce o Atelier da Consciência.</p>
+          </div>
+          <img src="./img/FundadoraAtelier.webp" alt="Catarina Português" loading="lazy">
+        </div>
+        <p class="my-justify indent-1">Oriento o meu trabalho através de cinco princípios fundamentais:</p>
+        <p class="home-center">Curiosidade · Profundidade · Expansão · Experiência · Continuidade</p>
+        <p class="my-justify indent-1">Foi através dos animais que descobri o trabalho energético, uma vertente que continuo a desenvolver através das Leituras de Aura para Animais.</p>
+        <p class="home-center"><a href="./animais/" class="link-accent home-link">Conhece este trabalho aqui.</a></p>
       </div>
-      </div>
+  </div>
 </section>
 
 
@@ -315,6 +292,11 @@ p {
           <span class="visually-hidden">Seguinte</span>
         </button>
       </div>
+      <div class="home-editorial home-center t-body" style="padding: 2rem 0;">
+        <h2 class="t-h2 text-accent">Vamos mantendo o contacto?</h2>
+        <p>Recebe informações sobre as próximas novidades e temas que vamos trabalhar no Atelier da Consciência.</p>
+        <a href="./Contactos.html?tipo=mailing-list" class="link-accent home-link">Aderir à mailing list</a>
+      </div>
 	  	    <div class="col-12 plan-break padsIndex">
     <p class="my-justify t-body indent-1" style="font-size: 12px;">
    O trabalho desenvolvido no Atelier da Consciência enquadra-se na área do desenvolvimento pessoal e energético, não substituindo acompanhamento médico ou psicológico quando necessário.
@@ -328,8 +310,9 @@ p {
     <div class="footer-container">
       <div class="footer-column">
         <ul class="footer-links">          
-          <li><strong>Catarina Português</strong></li>
-          <li>catarina.atelierdaconsciencia@gmail.com<br> <a href="https://www.instagram.com/catarinaportugues/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><strong>Atelier da Consciência</strong></li>
+          <li>@atelierdaconsciencia.pt</li>
+          <li><a href="./animais/">Leituras de Aura para Animais</a></li>
         </ul>
 		
       <p class="footer-support" style="text-align:center;">
