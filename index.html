@@ -23,11 +23,14 @@
     .home-editorial p { font-size: var(--ts-body); line-height: var(--lh-body); margin: 0 0 1.35rem; }
     .home-editorial .home-split { display: flex; gap: 2rem; align-items: center; margin: 4rem 0; }
     .home-editorial .home-about { margin-bottom: 6rem; }
+    .home-editorial .home-about { gap: 1.25rem; }
     .home-editorial .home-about .home-split-copy p:last-child { margin-bottom: 0; }
     .home-editorial .home-split img { width: 35%; height: auto; border-radius: 16px; }
     .home-editorial .home-candle { width: 35%; position: relative; align-self: stretch; }
     .home-editorial .home-candle img { position: absolute; width: 100%; height: 100%; object-fit: cover; }
-    .home-editorial .home-topics-title { position: relative; display: inline-block; background: #C18787; color: #fff !important; border-radius: 8px; padding: 0.15rem 0.45rem; margin: 0 0 1.15rem -4rem; }
+    .home-editorial .home-about-image { width: calc(40% - 1.25rem); position: relative; align-self: stretch; overflow: hidden; border-radius: 16px; }
+    .home-editorial .home-about-image img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .home-editorial .home-topics-title { position: relative; display: inline-block; background: #C18787; color: #F7F2EE !important; border-radius: 8px; padding: 0.15rem 1rem; margin: 0 0 1.15rem -4rem; }
     .home-editorial .home-about h2 { margin-bottom: 1.15rem; }
     .home-editorial .home-candle + .home-split-copy { padding-top: 10px; }
     .home-editorial .home-split-copy { flex: 1; min-width: 0; }
@@ -41,9 +44,9 @@
       .home-editorial .home-candle img { position: static; width: 100%; height: auto; }
       .home-editorial .home-topics-title { display: block; margin-left: 0; text-align: center; }
       .home-editorial .home-candle + .home-split-copy { padding-top: 0; }
-      .home-editorial .home-about img { order: -1; }
+      .home-editorial .home-about-image { width: min(282px, 85%); align-self: center; order: -1; }
+      .home-editorial .home-about-image img { position: static; width: 100%; height: auto; }
     }
-    .home-editorial .home-about img { width: min(192px, 85%); }
 p {
     font-size: 1.4em;
     margin: 0px 0 0;
@@ -117,12 +120,12 @@ p {
           <div class="home-candle"><img src="./img/Candle.webp" alt="Vela acesa" loading="lazy"></div>
           <div class="home-split-copy">
             <h2 class="t-h2 text-accent home-topics-title">O que vamos explorar?</h2>
-            <p class="home-topic">O nosso funcionamento: Compreender a mente, as emoções, as necessidades sensoriais e as particularidades de cada um de nós.</p>
-            <p class="home-topic">A dimensão energética: Conhecer a nossa dimensão energética e aprender diferentes práticas de trabalho energético.</p>
-            <p class="home-topic">Linguagens e sistemas simbólicos: Explorar os chakras, os quatro elementos, os Anjos, a astrologia, o Xamanismo, as cartas ou o Tarot como recursos de autoconhecimento.</p>
-            <p class="home-topic">Sensibilidade, perceção e intuição: Desenvolver, regular e contextualizar a nossa sensibilidade, aprofundando a nossa capacidade de perceção e intuição.</p>
-            <p class="home-topic">Arte, criatividade e expressão: Recorrer à criatividade, à imaginação e à expressão artística como formas de exploração pessoal.</p>
-            <p class="home-topic">Na vida real: Descobrir novas formas de cuidar de nós, de fazer escolhas, de nos relacionarmos e de desfrutarmos da vida.</p>
+            <p class="home-topic"><strong>O nosso funcionamento</strong>: Compreender a mente, as emoções, as necessidades sensoriais e as particularidades de cada um de nós.</p>
+            <p class="home-topic"><strong>A dimensão energética</strong>: Conhecer a nossa dimensão energética e aprender diferentes práticas de trabalho energético.</p>
+            <p class="home-topic"><strong>Linguagens e sistemas simbólicos</strong>: Explorar os chakras, os quatro elementos, os Anjos, a astrologia, o Xamanismo, as cartas ou o Tarot como recursos de autoconhecimento.</p>
+            <p class="home-topic"><strong>Sensibilidade, perceção e intuição</strong>: Desenvolver, regular e contextualizar a nossa sensibilidade, aprofundando a nossa capacidade de perceção e intuição.</p>
+            <p class="home-topic"><strong>Arte, criatividade e expressão</strong>: Recorrer à criatividade, à imaginação e à expressão artística como formas de exploração pessoal.</p>
+            <p class="home-topic"><strong>Na vida real</strong>: Descobrir novas formas de cuidar de nós, de fazer escolhas, de nos relacionarmos e de desfrutarmos da vida.</p>
           </div>
         </div>
 
@@ -139,7 +142,7 @@ p {
             <p class="home-center"><strong>Curiosidade · Profundidade · Expansão · Experiência · Continuidade</strong></p>
             <p class="my-justify indent-1">Foi através dos animais que descobri o trabalho energético, uma vertente que continuo a desenvolver através das <a href="./animais/" class="link-accent animal-link">Leituras de Aura para Animais</a>.</p>
           </div>
-          <img src="./img/FundadoraAtelier.webp" alt="Catarina Português" loading="lazy">
+          <div class="home-about-image"><img src="./img/CatEMagie.jpeg" alt="Catarina e Magie" loading="lazy"></div>
         </div>
       </div>
   </div>

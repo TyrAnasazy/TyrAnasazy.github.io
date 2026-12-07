@@ -2064,6 +2064,14 @@ textarea::placeholder {
   width: min(100% - 2rem, 1200px); /* pick your max width */
   margin-inline: auto;
 }
+
+.page-section-title{
+  margin-bottom: 3rem !important;
+}
+
+.page-first-section-title{
+  margin-top: 0 !important;
+}
 /* Right-side image: float right, fixed width */
 .mediaRow .imageTerapias--right{
   float: right;

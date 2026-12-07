@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atelier da Consciência</title>
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+<link rel="stylesheet" href="css/style.css">
+	<link rel="icon" type="image/x-icon" href="./img/favicon.ico">
+<link rel="preload" href="css/fonts/Muli-Regular.woff2" as="font" type="font/woff2">
+<link rel="preload" href="css/fonts/Muli-SemiBold.woff2" as="font" type="font/woff2">
+<link rel="preload" href="css/fonts/Muli-Bold.woff2" as="font" type="font/woff2">
+</head>
+<body class="bg-page">
+    <header>  
+        <a style="float:left;margin-left:10px;color: #472410;" class="ImageBottomVisibility" href="./index.html"><img src="img/Tree_rosa.png" style="
+    height: 70px;
+    margin: -26px;
+    margin-left: 3px;
+    padding: 10px;
+"></a>
+        <a style="float:left;margin-left:10px;color: #472410;" class="ImageBottomVisibilityReverse" href="./index.html"><img src="img/Flor.webp" style="
+    height: 70px;
+    margin-bottom: -26px;
+    margin-top: -6px;
+    margin-left: 3px;
+"></a>
+    <nav class="desktop-nav" aria-label="Navegação principal">
+      <ul>
+        <li><a href="./index.html"><img src="./img/Untitled.png" style="height: 19px;padding: 0px;margin-top: -6px;" alt="" /></a></li>
+        <li><a href="./ConsultoriaTerapeutica.html">Consultoria Terapêutica</a></li>
+        <li><a href="./Caminho.html">O Caminho</a></li>
+        <li><a href="./Terapias.html">Técnicas Terapêuticas</a></li>
+        <li><a href="./MeditacaoLuaNova.html">Meditação da Lua Nova</a></li>
+        <li><a href="./Percursos.html">Percursos</a></li>
+        <li><a href="./Passos.html">Passos</a></li>
+        <li><a href="./Agenda.html">Agenda</a></li>
+        <li><a href="./Perguntas.html">Perguntas Frequentes</a></li>
+        <li><a href="./Contactos.html">Contacta-me</a></li>
+      </ul>
+    </nav>
+
+    <div class="mobile-header">
+      <button
+        class="hamburger"
+        id="hamburger-btn"
+        aria-controls="mobile-menu"
+        aria-expanded="false"
+        aria-label="Abrir menu"
+      >
+        <div class="bar" style="background: #472410;"></div>
+        <div class="bar" style="background: #472410;"></div>
+        <div class="bar" style="background: #472410;"></div>
+      </button>
+
+      <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-hidden="true">
+        <button class="close-btn" id="close-btn" aria-label="Fechar menu">&times;</button>
+
+        <ul>
+          <li><a href="./index.html"><img src="./img/Header.webp" style="height: 180px; margin-bottom: -20px;" alt="" /></a></li>
+          <li><a href="./ConsultoriaTerapeutica.html" class="BurgerText">Consultoria Terapêutica</a></li>
+          <li><a href="./Caminho.html" class="BurgerText">O Caminho</a></li>
+          <li><a href="./Terapias.html" class="BurgerText">Técnicas Terapêuticas</a></li>
+          <li><a href="./MeditacaoLuaNova.html" class="BurgerText">Meditação da Lua Nova</a></li>
+          <li><a href="./Percursos.html" class="BurgerText">Percursos</a></li>
+          <li><a href="./Passos.html" class="BurgerText">Passos</a></li>
+          <li><a href="./Agenda.html" class="BurgerText">Agenda</a></li>
+          <li><a href="./Perguntas.html" class="BurgerText">Perguntas Frequentes</a></li>
+          <li><a href="./Contactos.html" class="BurgerText">Contacta-me</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+    <main class="page-wrap pads">
+<h1 class="w3-center t-h1 mb-3 text-accent" style="margin-top:90px;">Contactos</h1>
+
+	  <p class="t-body contact-form" style="text-align: center;">Para marcar consultoria, pedir uma terapia energética ou reservar lugar num evento...</p>
+<form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="contact-form t-body" style="margin-top:20px;margin-bottom:20px;">
+  <!-- Web3Forms required -->
+  <input type="hidden" name="access_key" value="f563c9dc-c7df-45c3-8f4b-738542781bf8" />
+  <input type="hidden" name="from_name" value="Website Catarina Português" />
+
+  <!-- Subject will be set dynamically -->
+  <input type="hidden" name="subject" id="subject" value="Novo contacto via site" />
+
+  <!-- Honeypot -->
+  <input type="checkbox" name="botcheck" class="hidden" style="display:none;" />
+
+  <!-- Base fields -->
+  <label style="text-align:left;">
+    Nome *
+    <input type="text" name="nome" required />
+  </label>
+
+  <label style="text-align:left;">
+    Email *
+    <input type="email" name="email" required />
+  </label>
+
+  <label style="text-align:left;">
+    Telefone (se preferires que te ligue)
+    <input type="tel" name="telefone" />
+  </label>
+
+  <!-- Toggle -->
+  <fieldset class="form-toggle" style="text-align: center;">
+    <legend style="color:#472410;">Motivo do contacto</legend>
+
+    <label>
+      <input type="radio" name="tipo_contacto" value="Primeira sessão" checked />
+      Marcar Sessão
+    </label>
+
+    <label>
+      <input type="radio" name="tipo_contacto" value="Marcar uma terapia" />
+      Marcar uma Terapia
+    </label>
+
+    <label>
+      <input type="radio" name="tipo_contacto" value="Inscrição evento" />
+      Inscrição de evento
+    </label>
+
+    <label>
+      <input type="radio" name="tipo_contacto" value="Aderir à mailing list" />
+      Aderir à mailing list
+    </label>
+
+    <label>
+      <input type="radio" name="tipo_contacto" value="Informações" />
+      Informações
+    </label>
+  </fieldset>
+
+  <!-- Primeira sessão -->
+  <div id="primeiraSessao">
+    <label style="text-align:left;">
+      O que te trouxe aqui *
+      <textarea name="motivo" rows="4" required placeholder="Partilha brevemente o que te motivou a procurar acompanhamento"></textarea>
+    </label>
+
+    <label style="text-align:left;">
+      Melhor horário *
+      <input type="text" name="horario" required placeholder="Ex.: dias úteis 18h–21h" />
+    </label>
+  </div>
+
+  <!-- Evento -->
+  <div id="evento" hidden>
+    <label  style="text-align:left;">
+      Evento *
+      <select name="evento">
+        <option value="Meditação da Lua Nova" selected>Meditação da Lua Nova</option>
+        <option value="Percursos">Percursos</option>
+      </select>
+    </label>
+  </div>
+
+  <!-- Informações -->
+  <div id="informacoes" hidden>
+    <label style="text-align:left;">
+      Como te posso ajudar? *
+      <textarea name="informacoes_mensagem" rows="4" placeholder="Pergunta o que precisares de saber"></textarea>
+    </label>
+  </div>
+  
+	<!-- Terapia -->
+	<div id="terapia" hidden>
+	  <label style="text-align:left;">
+		Terapia *
+		<select name="terapia" id="terapiaSelect">
+		  <!-- Placeholder: shown when nothing selected; disappears after user picks one -->
+		  <option value="" disabled selected hidden>Seleciona uma opção</option>
+
+		  <option value="Leitura de Aura">Leitura de Aura</option>
+		  <option value="Alinhamento Energético e Reequilíbrio Emocional Profundo">
+			Alinhamento Energético e Reequilíbrio Emocional Profundo
+		  </option>
+		  <option value="Tarot Terapêutico">Tarot Terapêutico</option>
+		  <option value="Leitura de Aura para Animais">Leitura de Aura para Animais</option>
+		</select>
+	  </label>
+	</div>
+	
+	<!-- Animal -->
+	<!-- Leitura de Aura Animal -->
+<div id="auraAnimal" hidden>
+  <p class="t-body" style="text-align:center; margin-top:14px;">
+    Se sentes que este trabalho pode fazer sentido para o teu animal, podes partilhar a tua situação através do formulário.<br>
+    Cada caso é único e será olhado com atenção.
+  </p>
+
+  <p class="t-body" style="text-align:left; margin-top:14px; margin-bottom:8px;">
+    <strong>Sobre o animal</strong>
+  </p>
+
+  <label style="text-align:left;">
+    Nome do animal *
+    <input type="text" name="animal_nome" />
+  </label>
+
+  <label style="text-align:left;">
+    Espécie *
+    <input type="text" name="animal_especie" placeholder="Ex.: gato, cão" />
+  </label>
+
+  <label style="text-align:left;">
+    Contexto
+    <textarea name="animal_contexto" rows="3" placeholder="Breve contexto do animal e do momento atual"></textarea>
+  </label>
+
+  <label style="text-align:left;">
+    Nome das pessoas da casa
+    <input type="text" name="pessoas_casa" />
+  </label>
+
+  <label style="text-align:left;">
+    Morada
+    <input type="text" name="morada" />
+  </label>
+
+  <label style="text-align:left;">
+    Situação
+    <textarea name="animal_situacao" rows="4"></textarea>
+  </label>
+
+  <label style="text-align:left;">
+    O que te leva a procurar esta leitura neste momento? *
+    <textarea name="porque_agora" rows="5"></textarea>
+  </label>
+
+  <label style="text-align:left;">
+    Que questões, preocupações ou temas gostarias de ver abordados?
+    <textarea name="questoes_temas" rows="5"></textarea>
+  </label>
+</div>
+
+  <!-- GDPR consent -->
+<!-- Mailing list (optional) -->
+<label id="mailingListOptIn" class="gdpr">
+  <input class="contact-box" type="checkbox" name="mailing_list" value="Sim"  style="margin:0px;" />
+  <span>Quero receber por email a energia da Lua Nova e novidades do Atelier da Consciência</span>
+</label>
+
+<!-- GDPR consent (required) -->
+<label class="gdpr" style="
+    margin-top: -10px;
+">
+  <input class="contact-boxy" type="checkbox" name="gdpr_consent" required style="margin:0px;"/>
+  <span>
+        Li e aceito a <a href="./Privacidade.html" style="color: #A67C52 !important">Política de Privacidade</a> e autorizo o tratamento dos meus dados.
+  </span>
+</label>
+
+  <button id="submitBtn" type="submit">Enviar</button>
+<p class="t-body" style="text-align:center; margin-top:14px;">
+  Depois de receber o teu pedido, entrarei em contacto contigo para perceber melhor a situação e indicar-te os próximos passos.
+</p>
+  <!-- Inline messages -->
+  <div id="formSuccess" class="form-message success" role="status" aria-live="polite" hidden>
+    Obrigado! A tua mensagem foi enviada com sucesso. Vou responder-te assim que possível.
+  </div>
+
+  <div id="formError" class="form-message error" role="alert" aria-live="assertive" hidden>
+    Ocorreu um erro ao enviar. Por favor tenta novamente ou envia email para
+    <a href="mailto:catarina.atelierdaconsciencia@gmail.com">catarina.atelierdaconsciencia@gmail.com</a>.
+  </div>
+</form>
+
+    </main>
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <ul class="footer-links">          
+          <li><strong>Catarina Português</strong></li>
+          <li>catarina.atelierdaconsciencia@gmail.com<br> <a href="https://www.instagram.com/catarinaportugues/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+    <script src="css/script.js"></script>
+    <script>
+const form = document.getElementById("contactForm");
+
+const primeiraSessao = document.getElementById("primeiraSessao");
+const evento = document.getElementById("evento");
+const informacoes = document.getElementById("informacoes");
+const terapia = document.getElementById("terapia");
+const auraAnimal = document.getElementById("auraAnimal");
+
+const motivo = document.querySelector('[name="motivo"]');
+const horario = document.querySelector('[name="horario"]');
+const telefone = document.querySelector('[name="telefone"]');
+const eventoSelect = document.querySelector('[name="evento"]');
+const terapiaSelect = document.querySelector('[name="terapia"]');
+const informacoesMensagem = document.querySelector('[name="informacoes_mensagem"]');
+const mailingList = document.querySelector('[name="mailing_list"]');
+const mailingListOptIn = document.getElementById("mailingListOptIn");
+
+const animalNome = document.querySelector('[name="animal_nome"]');
+const animalEspecie = document.querySelector('[name="animal_especie"]');
+const animalContexto = document.querySelector('[name="animal_contexto"]');
+const pessoasCasa = document.querySelector('[name="pessoas_casa"]');
+const morada = document.querySelector('[name="morada"]');
+const animalSituacao = document.querySelector('[name="animal_situacao"]');
+const porqueAgora = document.querySelector('[name="porque_agora"]');
+const questoesTemas = document.querySelector('[name="questoes_temas"]');
+
+const subject = document.getElementById("subject");
+
+function setRequiredForAuraAnimal(isRequired){
+  animalNome.required = isRequired;
+  animalEspecie.required = isRequired;
+  porqueAgora.required = isRequired;
+
+  // optional
+  animalContexto.required = false;
+  pessoasCasa.required = false;
+  morada.required = false;
+  animalSituacao.required = false;
+  questoesTemas.required = false;
+}
+
+function clearAuraAnimal(){
+  animalNome.value = "";
+  animalEspecie.value = "";
+  animalContexto.value = "";
+  pessoasCasa.value = "";
+  morada.value = "";
+  animalSituacao.value = "";
+  porqueAgora.value = "";
+  questoesTemas.value = "";
+}
+
+function updateForm() {
+  const tipo = document.querySelector('input[name="tipo_contacto"]:checked').value;
+  const isMailingList = (tipo === "Aderir à mailing list");
+
+  // Show/hide main sections
+  primeiraSessao.hidden = (tipo !== "Primeira sessão");
+  evento.hidden = (tipo !== "Inscrição evento");
+  informacoes.hidden = (tipo !== "Informações");
+  terapia.hidden = (tipo !== "Marcar uma terapia");
+  telefone.closest("label").hidden = isMailingList;
+  mailingListOptIn.hidden = isMailingList;
+
+  if (isMailingList) {
+    mailingList.checked = true;
+  } else {
+    mailingList.checked = false;
+  }
+
+  // Base required fields per flow
+  motivo.required = (tipo === "Primeira sessão");
+  horario.required = (tipo === "Primeira sessão");
+  eventoSelect.required = (tipo === "Inscrição evento");
+  eventoSelect.disabled = (tipo !== "Inscrição evento");
+  informacoesMensagem.required = (tipo === "Informações");
+  terapiaSelect.required = (tipo === "Marcar uma terapia");
+
+  // Determine if this is the "animal aura" case
+  const isAnimalAura =
+    (tipo === "Marcar uma terapia") &&
+    (terapiaSelect.value === "Leitura de Aura para Animais");
+
+  // Show/hide aura animal block + required fields
+  auraAnimal.hidden = !isAnimalAura;
+  setRequiredForAuraAnimal(isAnimalAura);
+
+  // Clear values when not used
+  if (tipo !== "Primeira sessão") {
+    motivo.value = "";
+    horario.value = "";
+  }
+  if (tipo !== "Inscrição evento") {
+    eventoSelect.value = "Meditação da Lua Nova";
+  }
+  if (tipo !== "Informações") {
+    informacoesMensagem.value = "";
+  }
+  if (tipo !== "Marcar uma terapia") {
+    terapiaSelect.value = "";
+    clearAuraAnimal();
+    auraAnimal.hidden = true;
+    setRequiredForAuraAnimal(false);
+  } else {
+    // If therapy is selected but not animal aura, clear animal fields
+    if (!isAnimalAura) {
+      clearAuraAnimal();
+    }
+  }
+
+  // Subject
+  if (tipo === "Primeira sessão") {
+    subject.value = "Pedido: Marcar Sessão";
+  } else if (tipo === "Inscrição evento") {
+    subject.value = `Inscrição: ${eventoSelect.value}`;
+  } else if (isAnimalAura) {
+    subject.value = "Pedido: Leitura de Aura Animal";
+  } else if (tipo === "Informações") {
+    subject.value = "Pedido: Informações";
+  } else if (isMailingList) {
+    subject.value = "Pedido: Aderir à mailing list";
+  } else {
+    subject.value = "Pedido: Terapia";
+  }
+}
+
+document.querySelectorAll('input[name="tipo_contacto"]').forEach(radio => {
+  radio.addEventListener("change", updateForm);
+});
+terapiaSelect.addEventListener("change", updateForm);
+eventoSelect.addEventListener("change", updateForm);
+
+// Agenda links can open the form already set up for a specific event.
+const contactParams = new URLSearchParams(window.location.search);
+if (contactParams.get("tipo") === "evento") {
+  const requestedEvent = contactParams.get("evento");
+  const matchingEvent = Array.from(eventoSelect.options).find(
+    (option) => option.value === requestedEvent
+  );
+
+  if (matchingEvent) {
+    eventoSelect.value = matchingEvent.value;
+    document.querySelector('input[name="tipo_contacto"][value="Inscrição evento"]').checked = true;
+  }
+} else if (contactParams.get("tipo") === "terapia") {
+  const requestedTherapy = contactParams.get("terapia");
+  const matchingTherapy = Array.from(terapiaSelect.options).find(
+    (option) => option.value === requestedTherapy
+  );
+
+  if (matchingTherapy) {
+    terapiaSelect.value = matchingTherapy.value;
+    document.querySelector('input[name="tipo_contacto"][value="Marcar uma terapia"]').checked = true;
+  }
+} else if (contactParams.get("tipo") === "mailing-list") {
+  document.querySelector('input[name="tipo_contacto"][value="Aderir à mailing list"]').checked = true;
+}
+
+updateForm();
+</script>
+
+</body>
+</html>
