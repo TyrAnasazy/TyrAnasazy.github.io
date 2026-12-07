@@ -60,6 +60,11 @@
     <main class="w3-row-padding w3-container Acompanhamento pads" style="padding-top: 110px !important;">
       <div class="container-smooth t-body">
         <h1 class="w3-center t-h1 mb-5 text-accent">Como Participar</h1>
+        <h2 class="t-h2 text-brand">Encontros em grupo</h2>
+        <p class="my-justify t-body indent-1">O trabalho desenvolve-se em pequenos grupos de até seis participantes, durante 3 horas num ambiente que dá espaço à aprendizagem, à experimentação, à partilha e à descoberta individual.</p>
+        <p class="my-justify t-body indent-1">Os temas de exploração vão variando ao longo do tempo, adere à nossa mailing list para os receberes mensalmente.</p>
+        <p class="my-justify t-body indent-1">Podes frequentar o Atelier regularmente ou apenas nalgum mês específico (acresce 20€ à mensalidade de 65€ por 4 sessões).</p>
+        <p class="my-justify t-body indent-1">Se gostarias de participar, escreve-me para saberes mais sobre os próximos encontros.</p>
         <h3 class="t-h3 text-brand">Gostarias de criar um grupo com amig@s?</h3>
         <p class="my-justify t-body indent-1">Se tens amig@s com quem gostarias de partilhar esta experiência, podem criar o vosso próprio grupo, e entrar em contacto comigo. Podemos conversar sobre os vossos interesses e combinar um horário, de acordo com a disponibilidade.</p>
         <h2 class="t-h2 text-brand">Consultoria individual</h2>
@@ -67,7 +72,7 @@
         <p class="t-body">Duração: 1h30<br>Valor: 65 € por sessão (120€ para pack de 2 sessões/mês em acompanhamentos regulares)<br>Sessões avulsas, mediante marcação.</p>
         <h2 class="t-h2 text-brand">Escreve-me</h2>
         <p class="my-justify t-body indent-1">Gostarias de participar, marcar uma sessão individual aderires à mailing list ou esclarecer alguma questão? Escreve-me através do formulário abaixo.</p>
-        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="contact-form t-body" style="margin-top:20px;margin-bottom:20px;">
+        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="contact-form t-body" style="margin-top:20px;margin-bottom:20px;scroll-margin-top:100px;">
           <input type="hidden" name="access_key" value="f563c9dc-c7df-45c3-8f4b-738542781bf8">
           <input type="hidden" name="from_name" value="Website Catarina Português">
           <input type="hidden" name="subject" id="subject" value="Novo contacto via site">
@@ -77,7 +82,8 @@
           <label style="text-align:left;">Telefone (se preferires que te ligue)<input type="tel" name="telefone"></label>
           <fieldset class="form-toggle" style="text-align:center;">
             <legend style="color:#472410;">Em que estás interessado?</legend>
-            <label><input type="radio" name="tipo_contacto" value="Criar um grupo com amigos" required> Criar um grupo com amigos</label>
+            <label><input type="radio" name="tipo_contacto" value="Participar nos encontros em grupo" required> Participar nos encontros em grupo</label>
+            <label><input type="radio" name="tipo_contacto" value="Criar um grupo com amigos"> Criar um grupo com amigos</label>
             <label><input type="radio" name="tipo_contacto" value="Marcar uma sessão individual"> Marcar uma sessão individual</label>
             <label><input type="radio" name="tipo_contacto" value="Pedir informações"> Pedir informações</label>
             <label><input type="radio" name="tipo_contacto" value="Aderir à mailing list"> Aderir à mailing list</label>
@@ -89,6 +95,11 @@
           <div id="messageFields" hidden>
             <label style="text-align:left;">Mensagem *<textarea name="mensagem" rows="5"></textarea></label>
           </div>
+          <fieldset id="groupFields" class="form-toggle" hidden>
+            <legend style="color:#472410;">A que grupo queres aderir?</legend>
+            <label><input type="checkbox" name="grupos[]" value="Lua Nova"> Lua Nova</label>
+            <label><input type="checkbox" name="grupos[]" value="Círculo de Mulheres"> Círculo de Mulheres</label>
+          </fieldset>
           <label id="mailingListOptIn" class="gdpr">
             <input class="contact-box" type="checkbox" name="mailing_list" value="Sim" style="margin:0px;">
             <span>Quero receber por email a programação e as novidades do Atelier da Consciência.</span>
@@ -118,12 +129,14 @@
       const mailingListOptIn = document.getElementById("mailingListOptIn");
       const individualFields = document.getElementById("individualFields");
       const messageFields = document.getElementById("messageFields");
+      const groupFields = document.getElementById("groupFields");
       const interestOptions = contactForm.querySelectorAll('input[name="tipo_contacto"]');
 
       function updateContactForm() {
         const selected = contactForm.querySelector('input[name="tipo_contacto"]:checked');
         const isMailingList = selected && selected.value === "Aderir à mailing list";
         const isIndividual = selected && selected.value === "Marcar uma sessão individual";
+        const isGroup = selected && selected.value === "Participar nos encontros em grupo";
         const needsMessage = selected && (selected.value === "Pedir informações" || selected.value === "Criar um grupo com amigos");
         mailingListOptIn.hidden = Boolean(isMailingList);
         individualFields.hidden = !isIndividual;
@@ -134,6 +147,8 @@
         messageFields.hidden = !needsMessage;
         messageFields.querySelector("textarea").disabled = !needsMessage;
         messageFields.querySelector("textarea").required = Boolean(needsMessage);
+        groupFields.hidden = !isGroup;
+        groupFields.disabled = !isGroup;
         if (isMailingList) mailingList.checked = true;
         contactForm.elements.subject.value = selected ? "Pedido: " + selected.value : "Novo contacto via site";
       }
