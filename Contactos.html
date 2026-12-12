@@ -31,8 +31,8 @@
         <li><a href="./index.html"><img src="./img/Untitled.png" style="height: 19px;padding: 0px;margin-top: -6px;" alt="Página inicial"></a></li>
         <li><a href="./ComoParticipar.html">Como participar</a></li>
         <li><a href="./Agenda.html">Programação</a></li>
-        <li><a href="./Contactos.html">Escreve-me</a></li>
         <li><a href="./Perguntas.html">Perguntas Frequentes</a></li>
+        <li><a href="./Contactos.html">Escreve-me</a></li>
       </ul>
     </nav>
 
@@ -55,8 +55,8 @@
           <li><a href="./index.html"><img src="./img/Header.webp" style="height: 180px; margin-bottom: -20px;" alt="Página inicial"></a></li>
           <li><a href="./ComoParticipar.html" class="BurgerText">Como participar</a></li>
           <li><a href="./Agenda.html" class="BurgerText">Programação</a></li>
-          <li><a href="./Contactos.html" class="BurgerText">Escreve-me</a></li>
           <li><a href="./Perguntas.html" class="BurgerText">Perguntas Frequentes</a></li>
+          <li><a href="./Contactos.html" class="BurgerText">Escreve-me</a></li>
         </ul>
       </div>
     </div>
@@ -64,7 +64,10 @@
     <main class="w3-row-padding w3-container Acompanhamento pads" style="padding-top: 110px !important;">
       <div class="container-smooth t-body">
         <h1 class="w3-center t-h1 text-accent page-section-title">Escreve-me</h1>
-        <p class="my-justify t-body indent-1">Gostarias de participar, marcar uma sessão individual aderires à mailing list ou esclarecer alguma questão? Escreve-me através do formulário abaixo.</p>
+        <div class="contact-form" style="gap: 0;">
+          <p class="my-justify t-body indent-1">Gostarias de participar, marcar uma sessão individual, aderir à mailing list ou esclarecer alguma questão? </p>
+          <p class="my-justify t-body indent-1">Escreve-me através do formulário abaixo:</p>
+        </div>
         <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="contact-form t-body" style="margin-top:20px;margin-bottom:20px;scroll-margin-top:100px;">
           <input type="hidden" name="access_key" value="f563c9dc-c7df-45c3-8f4b-738542781bf8">
           <input type="hidden" name="from_name" value="Website Catarina Português">
@@ -88,15 +91,12 @@
           <div id="messageFields" hidden>
             <label style="text-align:left;">Mensagem *<textarea name="mensagem" rows="5"></textarea></label>
           </div>
-          <fieldset id="groupFields" class="form-toggle" hidden>
+          <fieldset id="groupFields" class="form-toggle" hidden disabled>
             <legend style="color:#472410;">A que grupo queres aderir?</legend>
             <label><input type="checkbox" name="grupos[]" value="Lua Nova"> Lua Nova</label>
             <label><input type="checkbox" name="grupos[]" value="Círculo de Mulheres"> Círculo de Mulheres</label>
           </fieldset>
-          <label id="mailingListOptIn" class="gdpr">
-            <input class="contact-box" type="checkbox" name="mailing_list" value="Sim" style="margin:0px;">
-            <span>Quero receber por email a programação e as novidades do Atelier da Consciência.</span>
-          </label>
+          <input type="hidden" name="mailing_list" value="Sim" disabled>
           <label class="gdpr">
             <input class="contact-boxy" type="checkbox" name="gdpr_consent" required style="margin:0px;">
             <span>Li e aceito a <a href="./Privacidade.html" style="color:#A67C52 !important">Política de Privacidade</a> e autorizo o tratamento dos meus dados.</span>
@@ -119,19 +119,16 @@
     <script>
       const contactForm = document.getElementById("contactForm");
       const mailingList = contactForm.elements.mailing_list;
-      const mailingListOptIn = document.getElementById("mailingListOptIn");
       const individualFields = document.getElementById("individualFields");
       const messageFields = document.getElementById("messageFields");
-      const groupFields = document.getElementById("groupFields");
       const interestOptions = contactForm.querySelectorAll('input[name="tipo_contacto"]');
 
       function updateContactForm() {
         const selected = contactForm.querySelector('input[name="tipo_contacto"]:checked');
         const isMailingList = selected && selected.value === "Aderir à mailing list";
         const isIndividual = selected && selected.value === "Marcar uma sessão individual";
-        const isGroup = selected && selected.value === "Participar nos encontros em grupo";
         const needsMessage = selected && (selected.value === "Pedir informações" || selected.value === "Criar um grupo com amigos");
-        mailingListOptIn.hidden = Boolean(isMailingList);
+        mailingList.disabled = !isMailingList;
         individualFields.hidden = !isIndividual;
         individualFields.querySelectorAll("input, textarea").forEach((field) => {
           field.disabled = !isIndividual;
@@ -140,16 +137,10 @@
         messageFields.hidden = !needsMessage;
         messageFields.querySelector("textarea").disabled = !needsMessage;
         messageFields.querySelector("textarea").required = Boolean(needsMessage);
-        groupFields.hidden = !isGroup;
-        groupFields.disabled = !isGroup;
-        if (isMailingList) mailingList.checked = true;
         contactForm.elements.subject.value = selected ? "Pedido: " + selected.value : "Novo contacto via site";
       }
 
-      interestOptions.forEach((option) => option.addEventListener("change", () => {
-        mailingList.checked = false;
-        updateContactForm();
-      }));
+      interestOptions.forEach((option) => option.addEventListener("change", updateContactForm));
 
       const contactParams = new URLSearchParams(window.location.search);
       if (contactParams.get("tipo") === "mailing-list") {
