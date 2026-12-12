@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escreve-me | Atelier da Consciência</title>
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+<link rel="stylesheet" href="css/style.css">
+	<link rel="icon" type="image/x-icon" href="./img/favicon.ico">
+<link rel="preload" href="css/fonts/Muli-Regular.woff2" as="font" type="font/woff2">
+<link rel="preload" href="css/fonts/Muli-SemiBold.woff2" as="font" type="font/woff2">
+<link rel="preload" href="css/fonts/Muli-Bold.woff2" as="font" type="font/woff2">
+</head>
+<body class="bg-page">
+    <header>  
+        <a style="float:left;margin-left:10px;color: #472410;" class="ImageBottomVisibility" href="./index.html"><img src="img/Tree_rosa.png" style="
+    height: 70px;
+    margin: -26px;
+    margin-left: 3px;
+    padding: 10px;
+"></a>
+        <a style="float:left;margin-left:10px;color: #472410;" class="ImageBottomVisibilityReverse" href="./index.html"><img src="img/Flor.webp" style="
+    height: 70px;
+    margin-bottom: -26px;
+    margin-top: -6px;
+    margin-left: 3px;
+"></a>
+<nav class="desktop-nav" aria-label="Navegação principal">
+      <ul>
+        <li><a href="./index.html"><img src="./img/Untitled.png" style="height: 19px;padding: 0px;margin-top: -6px;" alt="Página inicial"></a></li>
+        <li><a href="./ComoParticipar.html">Como participar</a></li>
+        <li><a href="./programacao.html">Programação</a></li>
+        <li><a href="./Perguntas.html">Perguntas Frequentes</a></li>
+        <li><a href="./escreveme.html">Escreve-me</a></li>
+      </ul>
+    </nav>
+
+    <div class="mobile-header">
+      <button
+        class="hamburger"
+        id="hamburger-btn"
+        aria-controls="mobile-menu"
+        aria-expanded="false"
+        aria-label="Abrir menu"
+      >
+        <div class="bar" style="background: #472410;"></div>
+        <div class="bar" style="background: #472410;"></div>
+        <div class="bar" style="background: #472410;"></div>
+      </button>
+
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-hidden="true">
+        <button class="close-btn" id="close-btn" aria-label="Fechar menu">&times;</button>
+        <ul>
+          <li><a href="./index.html"><img src="./img/Header.webp" style="height: 180px; margin-bottom: -20px;" alt="Página inicial"></a></li>
+          <li><a href="./ComoParticipar.html" class="BurgerText">Como participar</a></li>
+          <li><a href="./programacao.html" class="BurgerText">Programação</a></li>
+          <li><a href="./Perguntas.html" class="BurgerText">Perguntas Frequentes</a></li>
+          <li><a href="./escreveme.html" class="BurgerText">Escreve-me</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+    <main class="w3-row-padding w3-container Acompanhamento pads" style="padding-top: 110px !important;">
+      <div class="container-smooth t-body">
+        <h1 class="w3-center t-h1 text-accent page-section-title">Escreve-me</h1>
+        <div class="contact-form" style="gap: 0;">
+          <p class="my-justify t-body indent-1">Gostarias de participar, marcar uma sessão individual, aderir à mailing list ou esclarecer alguma questão? </p>
+          <p class="my-justify t-body indent-1">Escreve-me através do formulário abaixo:</p>
+        </div>
+        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="contact-form t-body" style="margin-top:20px;margin-bottom:20px;scroll-margin-top:100px;">
+          <input type="hidden" name="access_key" value="f563c9dc-c7df-45c3-8f4b-738542781bf8">
+          <input type="hidden" name="from_name" value="Website Catarina Português">
+          <input type="hidden" name="subject" id="subject" value="Novo contacto via site">
+          <input type="checkbox" name="botcheck" style="display:none;">
+          <label style="text-align:left;">Nome *<input type="text" name="nome" required></label>
+          <label style="text-align:left;">Email *<input type="email" name="email" required></label>
+          <label style="text-align:left;">Telefone (se preferires que te ligue)<input type="tel" name="telefone"></label>
+          <fieldset class="form-toggle" style="text-align:center;">
+            <legend style="color:#472410;">Em que estás interessado?</legend>
+            <label><input type="radio" name="tipo_contacto" value="Participar nos encontros em grupo" required> Participar nos encontros em grupo</label>
+            <label><input type="radio" name="tipo_contacto" value="Criar um grupo com amigos"> Criar um grupo com amigos</label>
+            <label><input type="radio" name="tipo_contacto" value="Marcar uma sessão individual"> Marcar uma sessão individual</label>
+            <label><input type="radio" name="tipo_contacto" value="Pedir informações"> Pedir informações</label>
+            <label><input type="radio" name="tipo_contacto" value="Aderir à mailing list"> Aderir à mailing list</label>
+          </fieldset>
+          <div id="individualFields" hidden>
+            <label style="text-align:left;">O que te trouxe aqui *<textarea name="motivo" rows="5"></textarea></label>
+            <label style="text-align:left;">Melhor horário para ti *<input type="text" name="horario"></label>
+          </div>
+          <div id="messageFields" hidden>
+            <label style="text-align:left;">Mensagem *<textarea name="mensagem" rows="5"></textarea></label>
+          </div>
+          <fieldset id="groupFields" class="form-toggle" hidden disabled>
+            <legend style="color:#472410;">A que grupo queres aderir?</legend>
+            <label><input type="checkbox" name="grupos[]" value="Lua Nova"> Lua Nova</label>
+            <label><input type="checkbox" name="grupos[]" value="Círculo de Mulheres"> Círculo de Mulheres</label>
+          </fieldset>
+          <input type="hidden" name="mailing_list" value="Sim" disabled>
+          <label class="gdpr">
+            <input class="contact-boxy" type="checkbox" name="gdpr_consent" required style="margin:0px;">
+            <span>Li e aceito a <a href="./Privacidade.html" style="color:#A67C52 !important">Política de Privacidade</a> e autorizo o tratamento dos meus dados.</span>
+          </label>
+          <button type="submit">Enviar</button>
+        </form>
+      </div>
+    </main>
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <ul class="footer-links">          
+          <li><strong>Catarina Português</strong></li>
+          <li>catarina.atelierdaconsciencia@gmail.com<br> <a href="https://www.instagram.com/catarinaportugues/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+    <script src="css/script.js"></script>
+    <script>
+      const contactForm = document.getElementById("contactForm");
+      const mailingList = contactForm.elements.mailing_list;
+      const individualFields = document.getElementById("individualFields");
+      const messageFields = document.getElementById("messageFields");
+      const interestOptions = contactForm.querySelectorAll('input[name="tipo_contacto"]');
+
+      function updateContactForm() {
+        const selected = contactForm.querySelector('input[name="tipo_contacto"]:checked');
+        const isMailingList = selected && selected.value === "Aderir à mailing list";
+        const isIndividual = selected && selected.value === "Marcar uma sessão individual";
+        const needsMessage = selected && (selected.value === "Pedir informações" || selected.value === "Criar um grupo com amigos");
+        mailingList.disabled = !isMailingList;
+        individualFields.hidden = !isIndividual;
+        individualFields.querySelectorAll("input, textarea").forEach((field) => {
+          field.disabled = !isIndividual;
+          field.required = Boolean(isIndividual);
+        });
+        messageFields.hidden = !needsMessage;
+        messageFields.querySelector("textarea").disabled = !needsMessage;
+        messageFields.querySelector("textarea").required = Boolean(needsMessage);
+        contactForm.elements.subject.value = selected ? "Pedido: " + selected.value : "Novo contacto via site";
+      }
+
+      interestOptions.forEach((option) => option.addEventListener("change", updateContactForm));
+
+      const contactParams = new URLSearchParams(window.location.search);
+      if (contactParams.get("tipo") === "mailing-list") {
+        interestOptions.forEach((option) => {
+          if (option.value === "Aderir à mailing list") option.checked = true;
+        });
+      }
+      updateContactForm();
+    </script>
+
+</body>
+</html>
