@@ -14,7 +14,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="img/favicon_io/favicon-16x16.png">
   <link rel="icon" href="img/favicon_io/favicon.ico">
   <link rel="manifest" href="img/favicon_io/site.webmanifest">
-  <meta name="theme-color" content="#fcf8f6">
+  <meta name="theme-color" content="#FBF8F4">
   <style>
     @font-face {
       font-family: "The Youngest Book";
@@ -25,12 +25,14 @@
     }
 
     :root {
-      --nvr-cream: #efe6e0;
-      --nvr-sage: #625c35;
-      --nvr-wine: #733145;
-      --nvr-ink: #322b2b;
-      --nvr-white: #ffffff;
-      --nvr-soft: #fcf8f6;
+      --nvr-cream: #F3EAE1;
+      --nvr-sage: #E2D5C8;
+      --nvr-wine: #B86B52;
+      --nvr-ink: #2E2926;
+      --nvr-secondary: #5C534E;
+      --nvr-hover: #9E563F;
+      --nvr-white: #FBF8F4;
+      --nvr-soft: #F3EAE1;
     }
 
     .vida-real {
@@ -237,7 +239,7 @@
     .vida-real .nvr-topics-section .PinkTitle.MobileTitlePink {
       background-color: var(--nvr-cream) !important;
       box-shadow: none !important;
-      color: #733145 !important;
+      color: var(--nvr-wine) !important;
     }
 
     .vida-real .nvr-topics-section .nvr-plain-title {
@@ -441,7 +443,7 @@
     }
 
     .vida-real .nvr-feedback-section {
-      background: var(--nvr-soft);
+      background: var(--nvr-white);
       padding: clamp(2.5rem, 5vw, 4rem) 0;
       position: relative;
     }
@@ -465,7 +467,7 @@
 
     .vida-real .nvr-feedback-card {
       align-items: center;
-      background: var(--nvr-white);
+      background: var(--nvr-soft);
       border-top: 2px solid var(--nvr-sage);
       display: flex;
       flex-direction: column;
@@ -485,7 +487,7 @@
     }
 
     .vida-real .nvr-feedback-card small {
-      color: var(--nvr-wine);
+      color: var(--nvr-secondary);
       display: block;
       font-size: 1.05rem;
       font-weight: 700;
@@ -531,6 +533,20 @@
       margin: 0 0 1.5rem;
     }
 
+    .vida-real .nvr-about-card .nvr-about-name:not(:first-child) {
+      margin-top: 2rem;
+    }
+
+    .vida-real .nvr-about-card .nvr-footer-name {
+      margin: 2rem 0 0;
+      text-indent: 0;
+    }
+
+    .vida-real .nvr-about-card .nvr-footer-link {
+      display: block;
+      margin-top: 0.75rem;
+    }
+
     .vida-real .nvr-cta {
       background: transparent;
       border: 0;
@@ -546,14 +562,15 @@
       transition: color 160ms ease;
     }
 
-    .vida-real .nvr-cta:hover,
-    .vida-real .nvr-cta:focus {
-      color: var(--nvr-wine);
-    }
-
     .vida-real .nvr-cta:visited,
     .vida-real .nvr-cta:active {
       color: var(--nvr-wine);
+    }
+
+    .vida-real .nvr-cta:hover,
+    .vida-real .nvr-cta:focus,
+    .vida-real .nvr-cta:visited:hover {
+      color: var(--nvr-hover);
     }
 
     .vida-real .nvr-instagram-link {
@@ -562,6 +579,7 @@
     }
 
     .vida-real .nvr-about-card .nvr-disclaimer {
+      color: var(--nvr-secondary);
       font-size: 14px;
       line-height: 1.5;
       margin: 1.5rem auto 0;
@@ -669,16 +687,17 @@
     <section class="nvr-section nvr-section--white">
       <div class="nvr-inner">
         <h1 class="nvr-title">Na Vida Real</h1>
-        <p class="nvr-lead">Vamos olhar para as diferentes áreas da tua vida, perceber o que está a funcionar, o que precisa de mudar e construir uma forma de viver que faça mais sentido para ti.</p>
+        <p class="nvr-lead"><strong>Consultoria Parental e Organização da Vida Familiar</strong></p>
+        <p class="nvr-lead">Olhar para o teu filho e para a dinâmica da tua casa a partir da biologia, das necessidades emocionais e do perfil sensorial de cada criança — para construírem um dia a dia mais calmo, leve e ajustado à vossa realidade.</p>
       </div>
     </section>
 
     <section class="nvr-section nvr-section--soft nvr-topics-section">
       <div class="nvr-inner nvr-copy">
-        <p class="nvr-desktop-justify">O Atelier da Consciência é um espaço de prática regular de desenvolvimento pessoal onde o conhecimento, a intuição e o trabalho energético se cruzam de forma prática.</p>
-        <p>Tal como num atelier de arte, existe um lugar, uma regularidade e uma forma de trabalhar, mas os projetos que ali se desenvolvem vão mudando.</p>
-        <p>É um espaço para aprofundarmos o conhecimento de quem somos, desenvolvermos capacidades e ferramentas, explorarmos novas perspetivas e descobrirmos outras possibilidades de ser e viver.</p>
-        <p>Com profundidade, curiosidade e prazer.</p>
+        <p>A forma como vivemos em família resulta do encontro entre o temperamento de cada um, o ambiente da casa e o ritmo dos nossos dias.</p>
+        <p>Muitas vezes, os desafios na parentalidade — birras intensas, dificuldade no sono, recusas à mesa, cansaço extremo ou conflitos constantes — não são "falta de regras" nem teimosia. São sinais de um sistema nervoso sobrecarregado ou de necessidades emocionais e sensoriais que ainda não foram compreendidas.</p>
+        <p>Aqui encontras um acompanhamento prático e personalizado onde olhamos para a criança e para a família como um todo: o corpo, o desenvolvimento cerebral, a sensibilidade aos estímulos do ambiente, as relações e a organização real da casa.</p>
+        <p>O objetivo não é aplicar receitas rígidas de educação, mas sim ajudar-te a compreender o que está por trás do comportamento do teu filho e encontrar soluções simples que funcionem na vossa vida real.</p>
       </div>
       <div class="nvr-topics-block">
         <div class="nvr-inner LineTopics">
@@ -686,17 +705,45 @@
             <img src="img/SofaCaneca.webp" alt="Sofá e caneca" class="MobileWidthCandle img-responsive" loading="lazy" decoding="async">
           </div>
           <div class="col-lg-8 col-md-12 MobileTopMargin nvr-index2-copy" style="line-height:0.95;padding:0 !important">
-            <p class="MobileCenter PinkTitle MobileTitlePink">O que vamos explorar?</p>
-            <p class="MobileCenter BordauxText BordauxPadding"><span class="nvr-topic">O nosso funcionamento — Compreender a mente, as emoções, as necessidades sensoriais e as particularidades de cada um de nós.</span><span class="nvr-topic">A dimensão energética — Conhecer a nossa dimensão energética e aprender diferentes práticas de trabalho energético.</span><span class="nvr-topic">Linguagens e sistemas simbólicos — Explorar os chakras, os quatro elementos, a astrologia ou o Tarot como recursos de autoconhecimento.</span><span class="nvr-topic">Sensibilidade, perceção e intuição — Desenvolver, regular e contextualizar a nossa sensibilidade, aprofundando a nossa capacidade de perceção e intuição.</span><span class="nvr-topic">Arte, criatividade e expressão — Recorrer à criatividade, à imaginação e à expressão artística como formas de exploração pessoal.</span><span class="nvr-topic">Na vida real — Descobrir novas formas de cuidar de nós, de fazer escolhas, de nos relacionarmos e de desfrutarmos da vida.</span></p>
+            <h2 class="MobileCenter PinkTitle MobileTitlePink">Algumas das áreas que podemos trabalhar:</h2>
+            <div class="MobileCenter BordauxText BordauxPadding">
+              <span class="nvr-topic"><strong>Regulação emocional e birras:</strong> Compreender o sistema nervoso da criança e como agir antes, durante e depois das explosões emocionais;</span>
+              <span class="nvr-topic"><strong>Perfil sensorial e neurodivergência:</strong> Aprender a ler as necessidades sensoriais do teu filho (procura ou sensibilidade a estímulos) e adaptar o ambiente e as rotinas;</span>
+              <span class="nvr-topic"><strong>Sono, alimentação e desfralde:</strong> Abordagens respeitosas e alinhadas com a biologia e a maturação de cada fase;</span>
+              <span class="nvr-topic"><strong>Limites, autonomia e cooperação:</strong> Como estabelecer regras claras com firmeza e gentileza, reduzindo lutas de poder no dia a dia;</span>
+              <span class="nvr-topic"><strong>Organização da casa e da vida familiar:</strong> Reorganizar espaços, brinquedos e rotinas para diminuir a sobrecarga sensorial das crianças e a carga mental dos pais;</span>
+              <span class="nvr-topic"><strong>Dinâmica entre irmãos e chegada de um bebé:</strong> Preparação, gestão de ciúmes e criação de espaço individual para cada filho;</span>
+              <span class="nvr-topic"><strong>Aliança parental e ritmo dos cuidadores:</strong> Gerir a exaustão parental, alinhar estratégias entre pai e mãe e respeitar os limites de cada um.</span>
+            </div>
           </div>
-        </div>
-        <div class="nvr-inner nvr-copy nvr-topics-follow-up">
-          <p>Os temas são pontos de partida para o desenvolvimento pessoal, não necessariamente propostas de formação nessas áreas.</p>
-          <p>Em cada encontro, o conhecimento cruza-se com a experiência. Podemos recorrer a momentos de aprendizagem e reflexão, meditações guiadas, práticas energéticas, vivências, expressão criativa e propostas de trabalho prático.</p>
-          <a href="#" class="nvr-cta">Como participar</a>
         </div>
       </div>
 
+      <div class="nvr-topics-block nvr-topics-block--mirror">
+        <div class="nvr-inner LineTopics">
+          <div class="col-lg-8 col-md-12 MobileTopMargin nvr-index2-copy" style="line-height:0.95">
+            <h2 class="nvr-plain-title">Este acompanhamento faz sentido para ti se:</h2>
+            <div class="MobileCenter BordauxText">
+              <span class="nvr-topic">Sentes que os dias em família vivem num esforço constante, entre pressas, gritos e desgaste;</span>
+              <span class="nvr-topic">Já leste livros ou seguiste dicas de parentalidade que parecem ótimas na teoria, mas não resultam com o teu filho;</span>
+              <span class="nvr-topic">Notas que o teu filho fica facilmente sobrecarregado com ruídos, mudanças de rotina, roupas, comida ou ambientes agitados;</span>
+              <span class="nvr-topic">Tens um filho neurodivergente (ou suspeitas que tenha um funcionamento sensorial diferente) e procuras estratégias ajustadas a ele, sem rótulos nem julgamentos;</span>
+              <span class="nvr-topic">Sentes que a casa e as rotinas estão desorganizadas e acabam por aumentar o caos emocional de todos;</span>
+              <span class="nvr-topic">Queres fortalecer a relação com o teu filho, dando-lhe segurança e limites sem recorrer a castigos ou ameaças.</span>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-12 w3-center MobileMarginCandle ImageBottomMargin nvr-index2-image" style="padding:0 !important">
+            <img src="img/2pessoasMaior.webp" alt="Duas pessoas" class="MobileWidthCandle nvr-people-image img-responsive" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <div class="nvr-inner nvr-copy">
+          <p>Cada criança tem um temperamento único e cada família tem os seus próprios recursos e limitações. Por isso, não trabalhamos com fórmulas padrão.</p>
+          <p>Nas sessões, cruzamos a biologia do desenvolvimento, a higiene sensorial e as necessidades emocionais básicas da criança para desenhar ajustes simples, realistas e aplicáveis logo no dia seguinte.</p>
+          <p>As sessões são individuais (para um ou ambos os pais), realizadas online ou presencialmente, e o ritmo de acompanhamento é definido consoante as vossas necessidades.</p>
+          <p>Duração: 1h30<br>Valor: 65€</p>
+          <a href="NaVidaRealContactos.html" class="nvr-cta">Marcar uma sessão ou pedir informações</a>
+        </div>
+      </div>
 
     <div class="nvr-central-group nvr-feedback-section">
       <div class="nvr-inner">
@@ -737,21 +784,13 @@
 
     <section class="nvr-section nvr-about">
       <div class="nvr-inner nvr-about-card nvr-copy">
-        <h2 class="nvr-about-name">Sobre mim</h2>
-        <p>Sou licenciada em Biologia, mas a minha curiosidade nunca se limitou a uma única área do conhecimento. Fascinam-me o funcionamento do ser humano, a natureza, a arte e as diferentes formas de expressão, a imaginação, a consciência e a dimensão energética da vida.</p>
-        <p>Gosto de descobrir relações entre universos aparentemente distintos, de explorar possibilidades e de encontrar formas simples de tornar compreensível aquilo que parece complexo. A intuição tem um lugar importante no meu trabalho, tanto na criação de meditações e vivências como na exploração dos diferentes temas.</p>
-        <p>Num mundo já tão cheio de obrigações, preocupações, rotinas e momentos difíceis, quero criar um espaço onde possamos fazer um trabalho profundo de desenvolvimento pessoal sem perder o prazer pelo caminho. Onde possamos aprender, experimentar, surpreender-nos e descobrir novas formas de sermos e vivermos.</p>
-        <p>É desse encontro entre os meus diferentes interesses que nasce o Atelier da Consciência.</p>
-        <p>É a partir de tudo isto que oriento o trabalho no Atelier da Consciência através de cinco princípios fundamentais:</p>
-        <p>Curiosidade · Profundidade · Expansão · Experiência · Continuidade</p>
-        <p>Foi através dos animais que descobri o trabalho energético, uma vertente do meu percurso que continuarei a proporcionar através da técnica que desenvolvi de Leituras de Aura para Animais.</p>
-        <a href="#" class="nvr-cta">Conhece este trabalho aqui.</a>
-        <h2 class="nvr-about-name">Vamos mantendo o contacto?</h2>
-        <p>Recebe informações sobre as próximas novidades e temas que vamos trabalhar no Atelier da Consciência.</p>
-        <a href="#" class="nvr-cta">Aderir à mailing list</a>
+        <h2 class="nvr-about-name">Catarina S. M. Português</h2>
+        <p>Sou licenciada em Biologia e mãe. A minha formação ensinou-me a olhar para o ser humano como um sistema vivo, onde o corpo, o cérebro, as emoções e o ambiente estão em constante interação.</p>
+        <p>Ao longo do meu percurso — e muito especialmente através da minha própria experiência como mãe neurodivergente de uma criança neurodivergente — percebi que tentar encaixar as crianças em métodos rígidos só gera frustração nos pais e insegurança nos filhos. Quando aprendemos a ver o que o sistema nervoso e o perfil sensorial de cada criança estão realmente a pedir, tudo muda: a casa acalma, as relações ganham leveza e as soluções tornam-se óbvias.</p>
+        <p>É nessa ponte entre o conhecimento biológico, a compreensão emocional e a organização prática do quotidiano que nasce a minha consultoria parental.</p>
         <a href="NaVidaRealContactos.html" class="nvr-cta">Contactos</a>
-        <a href="https://www.instagram.com/navidareal.pt/" class="nvr-cta nvr-instagram-link" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <p class="nvr-disclaimer">O trabalho desenvolvido no Na Vida Real enquadra-se na área do desenvolvimento pessoal e da organização da vida, não substituindo acompanhamento médico, psicológico ou outro acompanhamento clínico quando necessário.</p>
+        <p class="nvr-disclaimer">O acompanhamento realizado no Na Vida Real enquadra-se na área da consultoria parental e organização da vida familiar, não substituindo acompanhamento médico, psicológico, de terapia ocupacional ou outro acompanhamento clínico especializado quando necessário.</p>
+        <p class="nvr-disclaimer">Catarina S. M. Português<br><a href="mailto:catarinasmportugues@gmail.com">catarinasmportugues@gmail.com</a></p>
       </div>
     </section>
   </main>
