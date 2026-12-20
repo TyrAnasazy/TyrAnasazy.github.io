@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" type="image/x-icon" href="./img/favicon.ico">
   <style>
-    .parental-page { padding-top: 110px !important; }
+    .parental-page { padding-top: 110px !important; padding-bottom: 15px !important; }
     .parental-copy p { margin: 0 0 1.35rem; text-align: justify; text-indent: 30px; }
     .parental-section { margin: 3rem 0; }
     .parental-split { display: flex; align-items: stretch; gap: 1.5rem; }
@@ -28,6 +28,8 @@
     .parental-carousel .carousel-item p { font-size: var(--ts-body); line-height: 1.6; }
     .parental-carousel .carousel-item small { color: #A67C52; display: block; margin-top: 1rem; }
     .parental-about { margin: 3rem 0; }
+    .parental-disclaimer { max-width: 760px; margin: 1.5rem auto 0; font-size: 14px; line-height: 1.5; text-align: center; }
+    @media (max-width: 768px) { .parental-disclaimer { font-size: 13px; } }
     @media (max-width: 1128px) {
       .parental-split { flex-direction: column; }
       .parental-image, .parental-mirror .parental-image { flex: 0 0 auto; width: min(282px, 85%); align-self: center; transform: none; }
@@ -146,7 +148,6 @@
         <p>Ao longo do meu percurso, e muito especialmente através da minha própria experiência como mãe neurodivergente de uma criança neurodivergente, percebi que tentar encaixar as crianças em métodos rígidos só gera frustração nos pais e insegurança nos filhos. Precisei de estudar a fundo a parentalidade, o desenvolvimento infantil e a regulação do sistema nervoso, e descobri que quando aprendemos a ler o que o corpo e as necessidades emocionais de cada criança estão realmente a pedir, a casa acalma e as soluções tornam-se muito mais simples.</p>
         <p>É nessa ponte entre o conhecimento biológico, a compreensão emocional e a organização prática do quotidiano que nasce a minha consultoria parental.</p>
         <div style="text-align: center; margin: 1.5rem 0;"><a href="escreveme.html" class="link-accent">Contactos</a></div>
-      <p class="t-body">O acompanhamento realizado no Atelier da Consciência enquadra-se na área da consultoria parental e organização da vida familiar, não substituindo acompanhamento médico, psicológico, de terapia ocupacional ou outro acompanhamento clínico especializado quando necessário.</p>
     </section>
     <section class="parental-section">
       <h2 class="t-h2 text-brand">Quem já trabalhou comigo descreve-o assim:</h2>
@@ -167,6 +168,7 @@
         <button class="carousel-control-next" type="button" data-bs-target="#parentalFeedbackCarousel" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Seguinte</span></button>
       </div>
     </section>
+    <p class="parental-disclaimer">O acompanhamento realizado no Atelier da Consciência enquadra-se na área da consultoria parental e organização da vida familiar, não substituindo acompanhamento médico, psicológico, de terapia ocupacional ou outro acompanhamento clínico especializado quando necessário.</p>
   </div>
 </main>
   <footer class="site-footer">
