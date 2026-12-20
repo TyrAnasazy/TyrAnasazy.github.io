@@ -28,6 +28,8 @@
     .parental-carousel .carousel-item p { font-size: var(--ts-body); line-height: 1.6; }
     .parental-carousel .carousel-item small { color: #A67C52; display: block; margin-top: 1rem; }
     .parental-about { margin: 3rem 0; }
+    .parental-about:has(+ .parental-section .parental-carousel) { margin-bottom: 0; }
+    .parental-about + .parental-section:has(.parental-carousel) { margin-top: 0.5rem; }
     .parental-disclaimer { margin: 1.5rem auto 0; font-size: 14px; line-height: 1.5; text-align: center; }
     @media (max-width: 768px) { .parental-disclaimer { font-size: 13px; } }
     @media (max-width: 1128px) {
@@ -92,12 +94,11 @@
 <main class="w3-row-padding w3-container Acompanhamento pads parental-page">
   <div class="container-smooth t-body">
     <h1 class="w3-center t-h1 mb-5 text-accent">Consultoria Parental e Organização da Vida Familiar</h1>
-    <div class="parental-copy"><p class="my-justify t-body indent-1">Olhar para o teu filho e para a dinâmica da tua casa a partir da biologia, das necessidades emocionais e da sensibilidade de cada criança, para construírem um dia a dia mais calmo, leve e ajustado à vossa realidade.</p></div>
+    <div class="parental-copy"><p class="my-justify t-body indent-1">Olhamos para o teu filho e para o ambiente em que vive a partir da biologia do desenvolvimento, das suas necessidades emocionais e ensino-te sobre regulação sensorial para construírem um dia a dia mais calmo, leve e ajustado à vossa realidade.</p></div>
     <div class="parental-copy">
-        <p>A forma como vivemos em família resulta do encontro entre as características de cada um, o ambiente da casa e o ritmo dos nossos dias.</p>
-        <p>Muitas vezes, os desafios na parentalidade, como birras intensas, dificuldade no sono, recusas à mesa, cansaço extremo ou conflitos constantes, não são "falta de regras" nem teimosia. São sinais de um sistema nervoso sobrecarregado ou de necessidades emocionais e sensoriais que ainda não foram compreendidas.</p>
-        <p>Todas as crianças precisam que o seu corpo e as suas emoções sejam vistos. Algumas adaptam-se com mais facilidade às exigências do dia a dia; outras são mais sensíveis ao ambiente, aos estímulos ou às mudanças e manifestam esse desconforto de forma mais intensa. Em ambos os casos, olhar para a criança a partir do seu funcionamento real transforma a dinâmica da família.</p>
-        <p>Aqui encontras um acompanhamento prático e personalizado onde olhamos para a criança e para a casa como um todo: o corpo, o desenvolvimento cerebral, a forma como reage aos estímulos do ambiente, as relações e a organização prática do dia a dia.</p>
+        <p style="margin-bottom: 0.45rem;">A forma como vivemos em família resulta do encontro entre as características de cada um, o ambiente da casa e o ritmo dos nossos dias. Muitas vezes, os desafios na parentalidade, como birras intensas, dificuldade no sono, recusas à mesa, cansaço extremo ou conflitos constantes, não são "falta de regras" nem teimosia. São sinais de um sistema nervoso sobrecarregado ou de necessidades emocionais e sensoriais que ainda não foram compreendidas.</p>
+        <p>Todas as crianças precisam de aprender a regular o seu sistema nervoso e que as suas emoções sejam vistas além do "mau comportamento". Algumas crianças adaptam-se com mais facilidade às exigências do dia a dia; outras são mais sensíveis ao ambiente, aos estímulos ou às mudanças e manifestam esse desconforto de forma mais intensa.</p>
+        <p style="margin-bottom: 0.45rem;">Aqui encontras um acompanhamento prático e personalizado onde olhamos para a criança e para o seu ambiente como um todo: o corpo (regulação de ritmos e sistema nervoso), a forma como reage aos estímulos do ambiente, as relações e a organização prática do dia a dia. Podemos observar também os espaços em que a criança vive, ajustando-os quando necessário.</p>
         <p>O objetivo não é aplicar receitas rígidas de educação, mas sim ajudar-te a compreender o que está por trás do comportamento do teu filho e encontrar soluções simples que funcionem na vossa vida real.</p>
       </div>
     <section class="parental-section">
@@ -120,36 +121,27 @@
         </div>
     </section>
     <section class="parental-section">
-      <div class="parental-split parental-mirror">
-        <div class="parental-content">
-          <h2 class="t-h2 text-brand">Este acompanhamento faz sentido para ti se:</h2>
-          <div class="parental-topics">
-              <span class="parental-topic">Sentes que os dias em família vivem num esforço constante, entre pressas, gritos e desgaste;</span>
-              <span class="parental-topic">Já leste livros ou seguiste dicas de parentalidade que parecem ótimas na teoria, mas não resultam com o teu filho;</span>
-              <span class="parental-topic">Notas que o teu filho fica facilmente sobrecarregado com ruídos, mudanças de rotina, roupas, comida ou ambientes agitados;</span>
-              <span class="parental-topic">Sentes que a casa e os espaços não estão a funcionar para a idade e as necessidades do teu filho, tornando as rotinas mais difíceis do que deveriam ser;</span>
-              <span class="parental-topic">Estás grávida ou no pós-parto e procuras orientação prática e humana para atravessar esta fase com mais tranquilidade;</span>
-              <span class="parental-topic">Queres fortalecer a relação com o teu filho, dando-lhe segurança e limites sem recorrer a castigos ou ameaças.</span>
-            </div>
-        </div>
-        <div class="parental-image"><img src="img/2pessoasMaior.webp" alt="Duas pessoas" loading="lazy"></div>
-      </div>
-      <div class="parental-copy">
-          <p>Cada criança tem as suas próprias características e cada família tem os seus recursos e limitações. Por isso, não trabalhamos com fórmulas padrão.</p>
-          <p>Nas sessões, cruzamos a biologia do desenvolvimento, a atenção ao ambiente sensorial e as necessidades emocionais básicas da criança para desenhar ajustes simples, realistas e aplicáveis logo no dia seguinte.</p>
+      <h3 class="t-h3 text-brand mt-4 text-start"><strong>Este acompanhamento faz sentido para ti se:</strong></h3>
+      <ul class="ms-3 text-start t-body">
+        <li>Sentes que os dias em família vivem num esforço constante, entre pressas, gritos e desgaste;</li>
+        <li>Já leste livros ou seguiste dicas de parentalidade que parecem ótimas na teoria, mas não resultam com o teu filho;</li>
+        <li>Notas que o teu filho fica facilmente sobrecarregado com ruídos, mudanças de rotina, roupas, comida ou ambientes agitados;</li>
+        <li>Sentes que a casa e os espaços não estão a funcionar para a idade e as necessidades do teu filho, tornando as rotinas mais difíceis do que deveriam ser;</li>
+        <li>Estás grávida ou no pós-parto e procuras orientação prática e humana para atravessar esta fase com mais tranquilidade;</li>
+        <li>Queres fortalecer a relação com o teu filho, dando-lhe segurança e limites sem recorrer a castigos ou ameaças.</li>
+      </ul>
+      <div class="parental-copy" style="margin-top: 1.5rem;">
+          <p style="margin-bottom: 0.65rem;">Cada criança tem as suas próprias características e cada família tem os seus recursos e limitações. Por isso, não trabalhamos com fórmulas padrão. Nas sessões, cruzamos a biologia do desenvolvimento, ensino-te sobre regulação sensorial e as necessidades emocionais básicas da tua criança e proponho ajustes simples, realistas e aplicáveis logo no dia seguinte.</p>
           <p>As sessões são individuais (para um ou ambos os pais), realizadas online ou presencialmente, e o ritmo de acompanhamento é definido consoante as vossas necessidades.</p>
           <p style="text-indent: 0; padding-left: 30px;">Duração: 1h30<br>Valor: 65€</p>
           <div style="text-align: center;"><a href="escreveme.html?tipo=individual#contactForm" class="link-accent">Marcar uma sessão ou pedir informações</a></div>
         </div>
     </section>
     <section class="parental-about parental-copy">
-      <h2 class="t-h2 text-brand">Catarina S. M. Português</h2>
-        <p>Sou licenciada em Biologia e mãe. A minha formação ensinou-me a olhar para o ser humano como um sistema vivo, onde o corpo, o cérebro, as emoções e o ambiente estão em constante interação.</p>
-        <p>Ao longo do meu percurso, e muito especialmente através da minha própria experiência como mãe neurodivergente de uma criança neurodivergente, percebi que tentar encaixar as crianças em métodos rígidos só gera frustração nos pais e insegurança nos filhos. Precisei de estudar a fundo a parentalidade, o desenvolvimento infantil e a regulação do sistema nervoso, e descobri que quando aprendemos a ler o que o corpo e as necessidades emocionais de cada criança estão realmente a pedir, a casa acalma e as soluções tornam-se muito mais simples.</p>
-        <p>É nessa ponte entre o conhecimento biológico, a compreensão emocional e a organização prática do quotidiano que nasce a minha consultoria parental.</p>
+      <h2 class="t-h2 text-brand">Porque faço este trabalho</h2>
+        <p>Como bióloga, mãe e terapeuta energética, cruzo o conhecimento sobre o desenvolvimento infantil, as necessidades sensoriais e emocionais e a organização prática da casa para apoiar cada família na sua realidade. É assim que quem já passou por este acompanhamento descreve a experiência:</p>
     </section>
     <section class="parental-section">
-      <h2 class="t-h2 text-brand">Quem já trabalhou comigo descreve-o assim:</h2>
       <div id="parentalFeedbackCarousel" class="carousel slide parental-carousel" data-bs-interval="false">
         <div class="carousel-inner"><div class="carousel-item active"><div class="carousel-content p-4">
                 <p>“A ajuda da Catarina foi inestimável, num momento de grande crise na vida do meu filho e da minha família. Tendo sabido da sua situação de saúde, a Catarina dispôs-se a ajudar-nos e ensinou-me a ver o meu filho sob uma perspetiva diferente, integrando a vertente física, mental, emocional e energética. Aos poucos mostrou-me como ajustar a minha forma de lidar com o meu filho a ele e às suas características, e não em função de ideias feitas e pré-concebidas que tantas vezes nos passam. Com isto, aprendi a estar com ele em presença e em verdade, o que ajudou a ultrapassar os desafios e tem permitido criar uma relação verdadeiramente próxima entre nós. Por tudo isto agradeço e recomendo IMENSAMENTE o trabalho da Catarina para quem, como eu, considera que ser mãe é algo que se aprende a cada dia, todos os dias, ao longo de toda uma vida.”</p>
@@ -179,9 +171,6 @@
           <li><a href="./animais/" class="animal-link">Leituras de Aura para Animais</a></li>
         </ul>
 		
-      <p class="footer-support" style="text-align:center;">
-        Este projeto teve o apoio da Câmara Municipal de Cascais através do programa +Empregabilidade.
-      </p>
       </div>
     </div>
   </footer>
