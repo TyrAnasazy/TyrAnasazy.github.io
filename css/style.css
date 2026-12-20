@@ -912,6 +912,19 @@ font-size: var(--ts-body);
   display: grid;
 }
 
+/* Keep Bootstrap's transitioning slides anchored to the same grid position. */
+#feedbackCarousel .carousel-item {
+  float: none;
+  margin-right: 0;
+  align-self: start;
+}
+
+#feedbackCarousel.carousel-fade .carousel-item,
+#feedbackCarousel.carousel-fade .active.carousel-item-start,
+#feedbackCarousel.carousel-fade .active.carousel-item-end {
+  transition: none !important;
+}
+
 
 .carousel-item p {
 font-size: var(--ts-body);
