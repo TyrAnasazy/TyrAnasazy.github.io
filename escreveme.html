@@ -150,6 +150,10 @@
         interestOptions.forEach((option) => {
           if (option.value === "Aderir à mailing list") option.checked = true;
         });
+      } else if (contactParams.get("tipo") === "individual") {
+        interestOptions.forEach((option) => {
+          if (option.value === "Marcar uma sessão individual") option.checked = true;
+        });
       }
       updateContactForm();
     </script>

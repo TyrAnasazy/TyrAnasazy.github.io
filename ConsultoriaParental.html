@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Consultoria Parental e Organização da Vida Familiar | Atelier da Consciência</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/x-icon" href="./img/favicon.ico">
+  <style>
+    .parental-page { padding-top: 110px !important; }
+    .parental-copy p { margin: 0 0 1.35rem; text-align: justify; text-indent: 30px; }
+    .parental-section { margin: 3rem 0; }
+    .parental-split { display: flex; align-items: stretch; gap: 1.5rem; }
+    .parental-image { flex: 0 0 35%; position: relative; }
+    .parental-image img { position: absolute; width: 100%; height: 100%; object-fit: cover; border-radius: 16px; }
+    .parental-mirror .parental-image { flex: 0 0 390px; align-self: center; transform: translateY(12px); }
+    .parental-mirror .parental-image img { position: static; width: 100%; height: auto; }
+    .parental-content { flex: 1; min-width: 0; }
+    .parental-topics-title { position: relative; z-index: 1; display: inline-block; margin: 0 0 1.15rem -2.5rem; padding: 0.15rem 0.45rem; background: #C18787; color: #F7F2EE !important; border-radius: 8px; }
+    .parental-topic { display: block; margin: 0 0 0.75rem; }
+    .parental-extra { margin-top: 0.75rem; }
+    .parental-carousel .carousel-item { text-align: center; }
+    .parental-carousel .carousel-item p { font-size: var(--ts-body); line-height: 1.6; }
+    .parental-carousel .carousel-item small { color: #A67C52; display: block; margin-top: 1rem; }
+    .parental-about { margin: 3rem 0; }
+    @media (max-width: 1128px) {
+      .parental-split { flex-direction: column; }
+      .parental-image, .parental-mirror .parental-image { flex: 0 0 auto; width: min(282px, 85%); align-self: center; transform: none; }
+      .parental-image img { position: static; width: 100%; height: auto; }
+      .parental-mirror .parental-image { order: -1; }
+      .parental-topics-title { display: block; margin-left: 0; text-align: center; }
+    }
+  </style>
+</head>
+<body class="bg-page">
+      <header>  
+        <a style="float:left;margin-left:10px;color: #472410;" class="ImageBottomVisibility" href="./index.html"><img src="img/Tree_rosa.png" style="
+    height: 70px;
+    margin: -26px;
+    margin-left: 3px;
+    padding: 10px;
+"></a>
+        <a style="float:left;margin-left:10px;color: #472410;" class="ImageBottomVisibilityReverse" href="./index.html"><img src="img/Flor.webp" style="
+    height: 70px;
+    margin-bottom: -26px;
+    margin-top: -6px;
+    margin-left: 3px;
+"></a>
+<nav class="desktop-nav" aria-label="Navegação principal">
+      <ul>
+        <li><a href="./index.html"><img src="./img/Untitled.png" style="height: 19px;padding: 0px;margin-top: -6px;" alt="Página inicial"></a></li>
+        <li><a href="./ComoParticipar.html">Como participar</a></li>
+        <li><a href="./programacao.html">Programação</a></li>
+        <li><a href="./Perguntas.html">Perguntas Frequentes</a></li>
+        <li><a href="./escreveme.html">Escreve-me</a></li>
+      </ul>
+    </nav>
+
+    <div class="mobile-header">
+      <button
+        class="hamburger"
+        id="hamburger-btn"
+        aria-controls="mobile-menu"
+        aria-expanded="false"
+        aria-label="Abrir menu"
+      >
+        <div class="bar" style="background: #472410;"></div>
+        <div class="bar" style="background: #472410;"></div>
+        <div class="bar" style="background: #472410;"></div>
+      </button>
+
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-hidden="true">
+        <button class="close-btn" id="close-btn" aria-label="Fechar menu">&times;</button>
+        <ul>
+          <li><a href="./index.html"><img src="./img/Header.webp" style="height: 180px; margin-bottom: -20px;" alt="Página inicial"></a></li>
+          <li><a href="./ComoParticipar.html" class="BurgerText">Como participar</a></li>
+          <li><a href="./programacao.html" class="BurgerText">Programação</a></li>
+          <li><a href="./Perguntas.html" class="BurgerText">Perguntas Frequentes</a></li>
+          <li><a href="./escreveme.html" class="BurgerText">Escreve-me</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+<main class="w3-row-padding w3-container Acompanhamento pads parental-page">
+  <div class="container-smooth t-body">
+    <h1 class="w3-center t-h1 mb-5 text-accent">Consultoria Parental e Organização da Vida Familiar</h1>
+    <div class="parental-copy"><p class="my-justify t-body indent-1">Olhar para o teu filho e para a dinâmica da tua casa a partir da biologia, das necessidades emocionais e da sensibilidade de cada criança, para construírem um dia a dia mais calmo, leve e ajustado à vossa realidade.</p></div>
+    <div class="parental-copy">
+        <p>A forma como vivemos em família resulta do encontro entre as características de cada um, o ambiente da casa e o ritmo dos nossos dias.</p>
+        <p>Muitas vezes, os desafios na parentalidade, como birras intensas, dificuldade no sono, recusas à mesa, cansaço extremo ou conflitos constantes, não são "falta de regras" nem teimosia. São sinais de um sistema nervoso sobrecarregado ou de necessidades emocionais e sensoriais que ainda não foram compreendidas.</p>
+        <p>Todas as crianças precisam que o seu corpo e as suas emoções sejam vistos. Algumas adaptam-se com mais facilidade às exigências do dia a dia; outras são mais sensíveis ao ambiente, aos estímulos ou às mudanças e manifestam esse desconforto de forma mais intensa. Em ambos os casos, olhar para a criança a partir do seu funcionamento real transforma a dinâmica da família.</p>
+        <p>Aqui encontras um acompanhamento prático e personalizado onde olhamos para a criança e para a casa como um todo: o corpo, o desenvolvimento cerebral, a forma como reage aos estímulos do ambiente, as relações e a organização prática do dia a dia.</p>
+        <p>O objetivo não é aplicar receitas rígidas de educação, mas sim ajudar-te a compreender o que está por trás do comportamento do teu filho e encontrar soluções simples que funcionem na vossa vida real.</p>
+      </div>
+    <section class="parental-section">
+      <div class="parental-split">
+        <div class="parental-image"><img src="img/SofaCaneca.webp" alt="Sofá e caneca" loading="lazy"></div>
+        <div class="parental-content">
+          <h2 class="t-h2 parental-topics-title">Algumas das áreas que podemos trabalhar:</h2>
+          <div class="parental-topics">
+              <span class="parental-topic"><strong>Regulação emocional e birras:</strong> Compreender o sistema nervoso da criança e como agir antes, durante e depois das explosões emocionais;</span>
+              <span class="parental-topic"><strong>Sensibilidade e necessidades sensoriais:</strong> Aprender a observar como o teu filho reage aos estímulos (ruído, movimento, texturas, mudanças) e adaptar as rotinas às suas características, com ou sem diagnóstico;</span>
+              <span class="parental-topic"><strong>Sono, alimentação e desfralde:</strong> Abordagens respeitosas e alinhadas com a biologia e a maturação de cada fase;</span>
+              <span class="parental-topic"><strong>Limites, autonomia e cooperação:</strong> Como estabelecer regras claras com firmeza e gentileza, reduzindo lutas de poder no dia a dia;</span>
+              <span class="parental-topic"><strong>Organização da casa e dos espaços:</strong> Reorganizar divisões, brinquedos e rotinas para que o espaço seja funcional, apetecível e convide a criança a movimentar-se e explorar com naturalidade, diminuindo também a carga mental dos pais;</span>
+            </div>
+        </div>
+      </div>
+      <div class="parental-topics parental-extra">
+          <span class="parental-topic"><strong>Gravidez, pós-parto e amamentação:</strong> Preparação para a chegada do bebé, apoio nas fases iniciais da maternidade, gestão da exaustão e adaptação da rotina familiar;</span>
+          <span class="parental-topic"><strong>Aliança parental e ritmo dos cuidadores:</strong> Alinhar estratégias entre pai e mãe, gerir o cansaço e respeitar os limites de cada um.</span>
+        </div>
+    </section>
+    <section class="parental-section">
+      <div class="parental-split parental-mirror">
+        <div class="parental-content">
+          <h2 class="t-h2 text-brand">Este acompanhamento faz sentido para ti se:</h2>
+          <div class="parental-topics">
+              <span class="parental-topic">Sentes que os dias em família vivem num esforço constante, entre pressas, gritos e desgaste;</span>
+              <span class="parental-topic">Já leste livros ou seguiste dicas de parentalidade que parecem ótimas na teoria, mas não resultam com o teu filho;</span>
+              <span class="parental-topic">Notas que o teu filho fica facilmente sobrecarregado com ruídos, mudanças de rotina, roupas, comida ou ambientes agitados;</span>
+              <span class="parental-topic">Sentes que a casa e os espaços não estão a funcionar para a idade e as necessidades do teu filho, tornando as rotinas mais difíceis do que deveriam ser;</span>
+              <span class="parental-topic">Estás grávida ou no pós-parto e procuras orientação prática e humana para atravessar esta fase com mais tranquilidade;</span>
+              <span class="parental-topic">Queres fortalecer a relação com o teu filho, dando-lhe segurança e limites sem recorrer a castigos ou ameaças.</span>
+            </div>
+          <div class="parental-copy"><p>Cada criança tem as suas próprias características e cada família tem os seus recursos e limitações. Por isso, não trabalhamos com fórmulas padrão.</p></div>
+        </div>
+        <div class="parental-image"><img src="img/2pessoasMaior.webp" alt="Duas pessoas" loading="lazy"></div>
+      </div>
+      <div class="parental-copy">
+          <p>Nas sessões, cruzamos a biologia do desenvolvimento, a atenção ao ambiente sensorial e as necessidades emocionais básicas da criança para desenhar ajustes simples, realistas e aplicáveis logo no dia seguinte.</p>
+          <p>As sessões são individuais (para um ou ambos os pais), realizadas online ou presencialmente, e o ritmo de acompanhamento é definido consoante as vossas necessidades.</p>
+          <p style="text-indent: 0; padding-left: 30px;">Duração: 1h30<br>Valor: 65€</p>
+          <div style="text-align: center;"><a href="escreveme.html?tipo=individual#contactForm" class="link-accent">Marcar uma sessão ou pedir informações</a></div>
+        </div>
+    </section>
+    <section class="parental-section">
+      <h2 class="t-h2 text-brand">Quem já trabalhou comigo descreve-o assim:</h2>
+      <div id="parentalFeedbackCarousel" class="carousel slide parental-carousel" data-bs-interval="false">
+        <div class="carousel-inner"><div class="carousel-item active"><div class="carousel-content p-4">
+                <p>“A ajuda da Catarina foi inestimável, num momento de grande crise na vida do meu filho e da minha família. Tendo sabido da sua situação de saúde, a Catarina dispôs-se a ajudar-nos e ensinou-me a ver o meu filho sob uma perspetiva diferente, integrando a vertente física, mental, emocional e energética. Aos poucos mostrou-me como ajustar a minha forma de lidar com o meu filho a ele e às suas características, e não em função de ideias feitas e pré-concebidas que tantas vezes nos passam. Com isto, aprendi a estar com ele em presença e em verdade, o que ajudou a ultrapassar os desafios e tem permitido criar uma relação verdadeiramente próxima entre nós. Por tudo isto agradeço e recomendo IMENSAMENTE o trabalho da Catarina para quem, como eu, considera que ser mãe é algo que se aprende a cada dia, todos os dias, ao longo de toda uma vida.”</p>
+                <small>Daniela</small>
+              </div></div>
+<div class="carousel-item"><div class="carousel-content p-4">
+                <p>“Como pai solteiro, é difícil manter a casa organizada quando tenho um rapaz cheio de energia e com mil brincadeiras ao mesmo tempo. A Catarina foi inestimável, chegou, leu o espaço rapidamente e ajudou-me a reorganizar as divisões mais desafiantes de forma simples e prática. Hoje, os brinquedos têm lugares definidos e estão agrupados por categorias, o que tornou a arrumação muito mais fácil.”</p>
+                <small>João</small>
+              </div></div>
+<div class="carousel-item"><div class="carousel-content p-4">
+                <p>“A Catarina traz às suas sessões uma clareza invejável que nos ajuda a desconstruir, reavaliar e simplificar a forma como vemos e pensamos o nosso quotidiano. Um pouco de ordem no caos. Recorri à sua ajuda numa época em que a minha vida e da minha família estava em fluxo e eu estava com dificuldade em reservar tempo para mim e para as coisas que me eram importantes. Ela ajudou-me a prioritizar, organizar e repensar onde estava a investir o meu tempo e energia, fosse a trabalhar ou nas pessoas e projetos à minha volta.”</p>
+                <small>Peter Taylor</small>
+              </div></div></div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#parentalFeedbackCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Anterior</span></button>
+        <button class="carousel-control-next" type="button" data-bs-target="#parentalFeedbackCarousel" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Seguinte</span></button>
+      </div>
+    </section>
+    <section class="parental-about parental-copy">
+      <h2 class="t-h2 text-brand">Catarina S. M. Português</h2>
+        <p>Sou licenciada em Biologia e mãe. A minha formação ensinou-me a olhar para o ser humano como um sistema vivo, onde o corpo, o cérebro, as emoções e o ambiente estão em constante interação.</p>
+        <p>Ao longo do meu percurso, e muito especialmente através da minha própria experiência como mãe neurodivergente de uma criança neurodivergente, percebi que tentar encaixar as crianças em métodos rígidos só gera frustração nos pais e insegurança nos filhos. Precisei de estudar a fundo a parentalidade, o desenvolvimento infantil e a regulação do sistema nervoso, e descobri que quando aprendemos a ler o que o corpo e as necessidades emocionais de cada criança estão realmente a pedir, a casa acalma e as soluções tornam-se muito mais simples.</p>
+        <p>É nessa ponte entre o conhecimento biológico, a compreensão emocional e a organização prática do quotidiano que nasce a minha consultoria parental.</p>
+        <a href="escreveme.html" class="link-accent">Contactos</a>
+      <p class="t-body">O acompanhamento realizado no Atelier da Consciência enquadra-se na área da consultoria parental e organização da vida familiar, não substituindo acompanhamento médico, psicológico, de terapia ocupacional ou outro acompanhamento clínico especializado quando necessário.</p>
+    </section>
+  </div>
+</main>
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <ul class="footer-links">          
+          <li><strong>Catarina M. Português</strong></li>
+          <li><a href="https://www.instagram.com/atelierdaconsciencia.pt/" target="_blank" rel="noopener noreferrer">@atelierdaconsciencia.pt</a></li>
+          <li><a href="./animais/" class="animal-link">Leituras de Aura para Animais</a></li>
+        </ul>
+		
+      <p class="footer-support" style="text-align:center;">
+        Este projeto teve o apoio da Câmara Municipal de Cascais através do programa +Empregabilidade.
+      </p>
+      </div>
+    </div>
+  </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="css/script.js"></script>
+</body>
+</html>
