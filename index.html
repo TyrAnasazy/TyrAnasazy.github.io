@@ -23,13 +23,14 @@
     .home-editorial p { font-size: var(--ts-body); line-height: var(--lh-body); margin: 0 0 1.35rem; }
     .home-editorial .home-split { display: flex; gap: 2rem; align-items: center; margin: 4rem 0; }
     .home-editorial .home-about { margin-bottom: 1.35rem; }
-    .home-editorial .home-about-end { margin-bottom: 6rem; }
-    .home-editorial .home-about { gap: 1.25rem; }
+    .home-editorial .home-about-end { margin-bottom: 4.5rem; }
+    .home-editorial .home-about { display: flow-root; }
+    .home-editorial .home-about .home-split-copy { padding-top: 12px; }
     .home-editorial .home-about .home-split-copy p:last-child { margin-bottom: 0; }
     .home-editorial .home-split img { width: 35%; height: auto; border-radius: 16px; }
     .home-editorial .home-candle { width: 35%; position: relative; align-self: stretch; }
     .home-editorial .home-candle img { position: absolute; width: 100%; height: 100%; object-fit: cover; }
-    .home-editorial .home-about-image { width: min(280px, 30%); }
+    .home-editorial .home-about-image { float: right; width: min(280px, 30%); margin: 0 0 1rem 1.25rem; }
     .home-editorial .home-about-image img { width: 100%; height: auto; }
     .home-editorial .home-topics-title { position: relative; display: inline-block; background: #9fa076; color: #F7F2EE !important; border-radius: 8px; padding: 0.15rem 1rem; margin: 0 0 1.15rem -4rem; }
     .home-editorial .home-about h2 { margin-bottom: 1.15rem; }
@@ -40,12 +41,14 @@
     .home-editorial .home-center { text-align: center; }
     @media (max-width: 928px) {
       .home-editorial .home-split { flex-direction: column; }
+      .home-editorial .home-about { display: flex; }
+      .home-editorial .home-about .home-split-copy { padding-top: 0; }
       .home-editorial .home-split img { width: min(282px, 85%); }
       .home-editorial .home-candle { width: min(282px, 85%); align-self: center; }
       .home-editorial .home-candle img { position: static; width: 100%; height: auto; }
       .home-editorial .home-topics-title { display: block; margin-left: 0; text-align: center; }
       .home-editorial .home-candle + .home-split-copy { padding-top: 0; }
-      .home-editorial .home-about-image { width: min(282px, 85%); align-self: center; order: -1; }
+      .home-editorial .home-about-image { float: none; width: min(282px, 85%); margin: 0; align-self: center; order: -1; }
       .home-editorial .home-about-image img { position: static; width: 100%; height: auto; }
     }
 p {
@@ -138,13 +141,13 @@ p {
         <p class="home-center"><a href="./ComoParticipar.html" class="link-accent home-link FontSizeTop">Como participar</a></p>
 
         <div class="home-split home-about">
-          <div class="home-split-copy">
+          <div class="home-about-image"><img src="./img/CatEMagie.jpeg" alt="Catarina e Magie" loading="lazy"></div>
+          <div class="home-split-copy plan-break">
             <p class="my-justify indent-1">A minha formação em Biologia ensinou-me a olhar para a vida como um sistema interligado, onde o corpo, a mente, as emoções, o ambiente e a energia estão em constante diálogo. É desse encontro entre os meus diferentes interesses, a minha experiência e a minha intuição que nasce o Atelier da Consciência, onde oriento o meu trabalho através de cinco princípios:</p>
             <p class="home-center"><strong>Curiosidade · Profundidade · Expansão · Experiência · Continuidade</strong></p>
             <p class="my-justify indent-1">Foi ao procurar ajudar os meus animais que descobri o trabalho energético, um caminho que continuo a aprofundar através das <a href="./animais/" class="link-accent animal-link">Leituras de Aura para Animais</a>.</p>
-            <p class="my-justify indent-1 plan-break" style="margin-top: -0.75rem;">Mais tarde, a maternidade e o acompanhamento do meu próprio filho levaram-me a mergulhar no estudo do desenvolvimento infantil, na regulação sensorial e emocional e na organização prática da vida familiar dando origem à <a href="./ConsultoriaParental.html" class="link-accent">Consultoria Parental e Organização da Vida Familiar</a>.</p>
+            <p class="my-justify indent-1" style="margin-top: -0.75rem;">Mais tarde, a maternidade e o acompanhamento do meu próprio filho levaram-me a mergulhar no estudo do desenvolvimento infantil, na regulação sensorial e emocional e na organização prática da vida familiar dando origem à <a href="./ConsultoriaParental.html" class="link-accent">Consultoria Parental e Organização da Vida Familiar</a>.</p>
           </div>
-          <div class="home-about-image"><img src="./img/CatEMagie.jpeg" alt="Catarina e Magie" loading="lazy"></div>
         </div>
         <p class="my-justify indent-1 home-about-end">Hoje, o Atelier da Consciência reúne estas diferentes vertentes. Algumas das pessoas que passaram por este espaço partilharam a sua experiência:</p>
       </div>
