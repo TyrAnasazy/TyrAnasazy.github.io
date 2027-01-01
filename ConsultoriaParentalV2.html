@@ -450,19 +450,27 @@
   
     .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
     .story-extra { display: block; }
+    .story-section .container { max-width: 1280px; }
+    .story-section .story-text p { max-width: none; }
+    .story-grid { grid-template-columns: minmax(260px, 30%) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); }
+    .story-sidebar { position: static; }
     .story-mother { background-color: var(--bg-white); }
     .story-child { background-color: var(--green-soft); }
-    .story-chapter-grid { display: grid; grid-template-columns: minmax(210px, 0.8fr) minmax(0, 1.6fr); gap: clamp(36px, 6vw, 88px); align-items: start; }
-    .story-chapter-aside { position: sticky; top: 110px; padding-top: 6px; }
+    .story-chapter-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 30%); gap: clamp(32px, 5vw, 72px); align-items: center; }
+    .story-chapter-aside { padding-top: 6px; }
     .story-chapter-number { display: block; margin-bottom: 20px; color: var(--green-mid); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.16em; }
     .story-chapter-quote { border-top: 1px solid var(--green-mid); padding-top: 22px; color: var(--green-dark); font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(1.7rem, 3vw, 2.45rem); font-weight: 600; line-height: 1.2; }
-    .story-chapter { max-width: 65ch; }
+    .story-chapter { max-width: none; }
+    .story-mother .story-chapter { max-width: 1060px; margin: 0 auto; }
+    .story-mother .story-chapter-aside { max-width: 760px; margin: 0 auto 36px; text-align: center; }
     .story-chapter p:last-child { margin-bottom: 0; }
     .story-highlight { color: var(--green-dark); font-weight: 700; background: var(--green-soft); box-decoration-break: clone; -webkit-box-decoration-break: clone; padding: 2px 4px; }
     .story-child .story-highlight { background: var(--bg-white); }
     @media (max-width: 860px) {
       .story-section { padding: 54px 0; }
-      .story-chapter-grid { grid-template-columns: 1fr; gap: 30px; }
+      .story-grid, .story-chapter-grid { grid-template-columns: 1fr; gap: 30px; }
+      .story-child .story-sidebar { order: -1; }
+      .story-child .story-sidebar, .story-grid .story-sidebar { width: min(100%, 340px); margin: 0 auto; }
       .story-chapter-aside { position: static; max-width: 520px; }
       .story-chapter-number { margin-bottom: 12px; }
       .story-chapter-quote { padding-top: 15px; }
@@ -500,7 +508,7 @@
     <section class="story-section" id="historia">
       <div class="container story-grid">
         <div class="story-sidebar">
-          <img class="story-photo" src="img/mom-child.webp" alt="Mãe e criança" loading="lazy">
+          <img class="story-photo" src="img/CatEMagie.webp" alt="Catarina e Magie" loading="lazy">
           <p class="story-quote">Não existem receitas padrão para seres humanos reais.</p>
         </div>
         <div class="story-text">
@@ -512,7 +520,7 @@
       </div>
     </section>
     <section class="story-section story-mother" aria-label="Quando fui mãe">
-      <div class="container story-chapter-grid">
+      <div class="container">
         <div class="story-chapter-aside" aria-hidden="true"><span class="story-chapter-number">02</span><p class="story-chapter-quote">Mas para o mundo ele estava ótimo, sempre!</p></div>
         <div class="story-chapter story-text">
         <p>Quando fui mãe, eu via o meu filho com muita clareza, mas as diretrizes que me davam de fora simplesmente não funcionavam connosco. Muito cedo percebi que ele sentia o mundo sem filtros: os ruídos, as texturas, as mudanças de rotina e o meu estado emocional eram notados e sinalizados por ele de forma muito óbvia desde muito pequenino.</p>
@@ -524,11 +532,11 @@
     </section>
     <section class="story-section story-child" aria-label="Cada criança é única">
       <div class="container story-chapter-grid">
-        <div class="story-chapter-aside" aria-hidden="true"><span class="story-chapter-number">03</span><p class="story-chapter-quote">Cada criança é única.</p></div>
         <div class="story-chapter story-text">
         <p>Compreendi que o mais importante nunca é a etiqueta ou o diagnóstico formal. <strong class="story-highlight">Cada criança é única</strong>, seja neurodivergente ou não. A neurodivergência apenas torna as crianças menos capazes de se moldarem e encaixarem em exigências irrealistas para si ou ritmos que não respeitam a sua biologia. Quando parei de tentar encaixar o meu filho em receitas padrão e passei a ajustar o ambiente, as rotinas e a nossa forma de estar na vida, tudo começou a funcionar melhor, e ele com o tempo evoluiu e prosperou.</p>
         <p>Percebi então que os meus conhecimentos podiam ser úteis a outras mães, e há dois anos que trabalho com outras mulheres que, tal como eu, precisaram de aprender e compreender os seus filhos que não estavam a conseguir ajudar como precisavam.</p>
         </div>
+        <div class="story-sidebar"><img class="story-photo" src="img/mom-child.webp" alt="Mãe e criança" loading="lazy"></div>
       </div>
     </section>
     <section class="services-section" id="acompanhamento"><div class="container">
