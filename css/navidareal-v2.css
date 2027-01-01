@@ -1,0 +1,72 @@
+:root {
+  --nvr-cream: #efece4;
+  --nvr-sage: #38554b;
+  --nvr-wine: #233831;
+  --nvr-ink: #2a2e2c;
+  --nvr-white: #fcfbf8;
+  --nvr-soft: #f7f5f0;
+}
+
+body.nvr-contact-page,
+body.nvr-privacy-page {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+
+.nvr-contact h1,
+.nvr-privacy h1,
+.nvr-privacy h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 600;
+}
+
+.nvr-contact form,
+.nvr-privacy__card {
+  border: 1px solid rgba(35, 56, 49, 0.14);
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(35, 56, 49, 0.05);
+}
+
+.nvr-contact__back,
+.nvr-privacy__back {
+  border-color: rgba(35, 56, 49, 0.35);
+  border-radius: 999px;
+  font-size: 0.95rem;
+  padding: 0.7rem 1.25rem;
+}
+
+.nvr-contact__back:hover,
+.nvr-contact__back:focus-visible,
+.nvr-privacy__back:hover,
+.nvr-privacy__back:focus-visible {
+  background: #e3e9e6;
+  transform: none;
+}
+
+.nvr-contact input:not([type="radio"]):not([type="checkbox"]),
+.nvr-contact textarea {
+  border: 1px solid rgba(35, 56, 49, 0.25);
+  border-radius: 8px;
+  font-family: inherit;
+}
+
+.nvr-contact input:focus,
+.nvr-contact textarea:focus {
+  outline-color: rgba(35, 56, 49, 0.22);
+}
+
+.nvr-contact button {
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.nvr-contact button:hover,
+.nvr-contact button:focus-visible {
+  background: var(--nvr-sage);
+  border-color: var(--nvr-sage);
+  color: var(--nvr-soft);
+}
+
+.nvr-contact__success { color: #38554b; }
