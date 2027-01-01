@@ -460,7 +460,11 @@
     .story-extra { display: block; }
     .story-section .container { max-width: 1280px; }
     .story-section .story-text p { max-width: none; }
-    .story-grid { grid-template-columns: minmax(260px, 30%) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); }
+    .story-grid { grid-template-columns: minmax(260px, 30%) minmax(0, 1fr); column-gap: clamp(32px, 5vw, 72px); row-gap: 24px; align-items: center; }
+    .story-grid .story-heading { grid-column: 2; grid-row: 1; font-size: 2.25rem; }
+    .story-grid .story-sidebar { grid-column: 1; grid-row: 2; position: relative; top: auto; }
+    .story-grid .story-text { grid-column: 2; grid-row: 2; }
+    .story-grid .story-quote { position: absolute; top: 100%; left: 0; }
     .story-sidebar { position: static; }
     .story-mother { background-color: var(--bg-white); }
     .story-child { background-color: var(--green-soft); }
@@ -477,6 +481,8 @@
     @media (max-width: 860px) {
       .story-section { padding: 54px 0; }
       .story-grid, .story-chapter-grid { grid-template-columns: 1fr; gap: 30px; }
+      .story-grid .story-heading, .story-grid .story-sidebar, .story-grid .story-text { grid-column: auto; grid-row: auto; }
+      .story-grid .story-quote { position: static; }
       .story-child .story-sidebar { order: -1; }
       .story-child .story-sidebar, .story-grid .story-sidebar { width: min(100%, 340px); margin: 0 auto; }
       .story-chapter-aside { position: static; max-width: 520px; }
@@ -515,12 +521,12 @@
     </div></div></section>
     <section class="story-section" id="historia">
       <div class="container story-grid">
+        <h2 class="story-heading">Como cheguei aqui</h2>
         <div class="story-sidebar">
           <img class="story-photo" src="img/CatEMagie.webp" alt="Catarina e Magie" loading="lazy">
           <p class="story-quote">Não existem receitas padrão para seres humanos reais.</p>
         </div>
         <div class="story-text">
-          <h2>Como cheguei aqui</h2>
         <p>Desde criança que a minha maior curiosidade sempre foi perceber como funcionavam as pessoas, porque não me faziam sentido! Lembro-me de, ainda pequena, tentar descobrir qual era a profissão em que se estudava a mente humana.</p>
         <p>Aos 12 anos já devorava livros de desenvolvimento pessoal, tentando compreender nas páginas o que não conseguia descodificar na vida real, na escola ou nas relações familiares. Nunca senti que houvesse algo de errado com a minha forma de percecionar o mundo; pelo contrário, parecia-me que o comportamento das outras pessoas é que muitas vezes não fazia sentido num ambiente demasiado ruidoso e rápido, não as compreendia. Só aos 19 anos, quando me deparei com o conceito de neurodivergência e recebi o meu diagnóstico, é que encontrei o enquadramento que faltava para compreender a diferença entre o meu funcionamento e o da maioria.</p>
         <p>Anos mais tarde, entrei em Biologia para procurar na ciência respostas para a intensidade com que eu sentia o mundo e a ligação profunda que tinha com os animais. Embora o meu percurso também me tenha levado a explorar outras dimensões do desenvolvimento pessoal e energético que me muniram de ferramentas de regulação sensorial e emocional e de formas de encarar as dificuldades que me foram muito úteis nos momentos desafiantes que foram surgindo, a Biologia deu-me a base estrutural para a forma como olho a vida: ensinou-me a olhar para o ser humano como um sistema vivo e interligado, onde o cérebro, o sistema nervoso, os intestinos, o sono, as emoções, o ambiente físico e as pessoas com quem convivemos estão em diálogo constante.</p>
