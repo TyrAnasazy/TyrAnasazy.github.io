@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Na Vida Real — Consultoria Parental e Organização da Vida Familiar</title>
-  <link rel="icon" href="./img/favicon.ico">
+  <link rel="icon" href="data:,">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -379,9 +379,9 @@
     .disclaimer {
       font-size: 0.88rem;
       color: var(--text-muted);
-      margin-top: 24px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border-soft);
+      max-width: 820px;
+      margin: 16px auto 0;
+      text-align: left;
     }
 
     footer {
@@ -457,6 +457,10 @@
     .testimonial-controls button { border: 1px solid var(--green-dark); border-radius: 50%; width: 42px; height: 42px; background: transparent; color: var(--green-dark); font-size: 1.4rem; line-height: 1; cursor: pointer; }
     .testimonial-controls button:hover { background: var(--green-soft); }
     .testimonial-count { color: var(--green-dark); font-size: 0.9rem; }
+    @media (min-width: 861px) {
+      .service-card { display: flex; align-items: center; justify-content: center; text-align: center; }
+      .details-meta { justify-content: center; text-align: center; }
+    }
     .story-extra { display: block; }
     .story-section .container { max-width: 1280px; }
     .story-section .story-text p { max-width: none; }
@@ -492,14 +496,14 @@
     @media (min-width: 861px) { .read-more-btn { display: none !important; } }
   </style>
 </head>
-<body>
+<body id="top">
   <header><div class="container nav-inner">
-    <a href="./index.html" class="brand">Na Vida Real</a>
+    <a href="#top" class="brand">Na Vida Real</a>
     <nav class="nav-links" aria-label="Navegação da página">
       <a href="#historia">Como cheguei aqui</a>
       <a href="#acompanhamento">Acompanhamento</a>
       <a href="#testemunhos">Testemunhos</a>
-      <a href="#detalhes" class="btn-primary">Marcar sessão</a>
+      <a href="./NaVidaRealContactos.html" class="btn-primary">Marcar sessão</a>
     </nav>
   </div></header>
   <main>
@@ -511,7 +515,7 @@
         <p>Seja para compreenderes o teu filho, seja porque é sensivel, neurodivergente ou mesmo que não se identifique com nenhuma destas caracteristicas, e devolveres calma à vossa casa, seja para te ajudares a ti próprio a decifrar os teus ritmos e sair da sobrecarga, este acompanhamento parte de um princípio simples: não existem receitas padrão para seres humanos reais.</p>
         <p>Juntamos o olhar da Biologia, a regulação sensorial e emocional e a organização prática do dia a dia para construir soluções que respeitem a vossa verdadeira natureza sem culpa e sem fórmulas pré-feitas.</p>
     
-      <div class="hero-actions"><a class="btn-primary" href="escreveme.html?tipo=individual">Marcar sessão</a><a class="btn-outline" href="#acompanhamento">Conhecer o acompanhamento</a></div>
+      <div class="hero-actions"><a class="btn-primary" href="./NaVidaRealContactos.html">Marcar sessão</a><a class="btn-outline" href="#acompanhamento">Conhecer o acompanhamento</a></div>
     </div></div></section>
     <section class="story-section" id="historia">
       <div class="container story-grid">
@@ -580,11 +584,13 @@
     <section class="details-section" id="detalhes"><div class="container"><div class="details-box">
       <h2>Detalhes Práticos</h2>
       <div class="details-meta"><span><strong>Sessões individuais:</strong> Online ou presenciais (zona do Estoril)</span><span><strong>Duração:</strong> 1h30 | <strong>Valor:</strong> 65€</span></div>
-      <a class="btn-primary" href="escreveme.html?tipo=individual">Marcar uma sessão ou pedir informações</a>
-      <p class="disclaimer"><em>Nota: Este acompanhamento enquadra-se na consultoria parental, pessoal e de organização da vida quotidiana, não substituindo acompanhamento médico, psicológico ou terapêutico especializado quando necessário. Tenho uma rede de contactos que fui construindo ao longo dos anos com médicos e terapeutas de confiança para questões específicas, que te posso facultar caso precises para ti ou para a tua criança.</em></p>
+      <a class="btn-primary" href="./NaVidaRealContactos.html">Marcar uma sessão ou pedir informações</a>
     </div></div></section>
   </main>
-  <footer><p>Catarina M. Português · <a href="https://www.instagram.com/atelierdaconsciencia.pt/" target="_blank" rel="noopener noreferrer">@atelierdaconsciencia.pt</a></p></footer>
+  <footer>
+    <p>Catarina M. Português</p>
+    <p class="disclaimer"><em>Nota: Este acompanhamento enquadra-se na consultoria parental, pessoal e de organização da vida quotidiana, não substituindo acompanhamento médico, psicológico ou terapêutico especializado quando necessário. Tenho uma rede de contactos que fui construindo ao longo dos anos com médicos e terapeutas de confiança para questões específicas, que te posso facultar caso precises para ti ou para a tua criança.</em></p>
+  </footer>
   <script>
     (() => {
       const container = document.getElementById("testimonial-slides");
