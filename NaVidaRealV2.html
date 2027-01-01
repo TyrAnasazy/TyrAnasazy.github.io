@@ -381,7 +381,7 @@
       color: var(--text-muted);
       max-width: 820px;
       margin: 16px auto 0;
-      text-align: left;
+      text-align: center;
     }
 
     footer {
@@ -490,6 +490,7 @@
     :focus-visible { outline: 3px solid #9a6b45; outline-offset: 3px; }
     @media (max-width: 860px) {
       .testimonials-grid { grid-template-columns: 1fr; }
+      .testimonials-grid.is-carousel .testimonial-card:not(.is-active) { display: none; }
       .js-story .story-extra:not(.open) { display: none; }
       .read-more-btn[hidden] { display: none; }
     }
@@ -533,7 +534,7 @@
     </section>
     <section class="story-section story-mother" aria-label="Quando fui mãe">
       <div class="container">
-        <div class="story-chapter-aside" aria-hidden="true"><span class="story-chapter-number">02</span><p class="story-chapter-quote">Mas para o mundo ele estava ótimo, sempre!</p></div>
+        <div class="story-chapter-aside" aria-hidden="true"><p class="story-chapter-quote">Mas para o mundo ele estava ótimo, sempre!</p></div>
         <div class="story-chapter story-text">
         <p>Quando fui mãe, eu via o meu filho com muita clareza, mas as diretrizes que me davam de fora simplesmente não funcionavam connosco. Muito cedo percebi que ele sentia o mundo sem filtros: os ruídos, as texturas, as mudanças de rotina e o meu estado emocional eram notados e sinalizados por ele de forma muito óbvia desde muito pequenino.</p>
         <p>As "soluções simples" que toda a gente recomendava falhavam uma atrás da outra. Passámos por fases muito exigentes no sono, por uma recusa alimentar severa e generalizada, em que a alimentação dele se reduziu praticamente a massa, clara de ovo e ervilhas quando o tentei integrar na escola. <strong class="story-highlight">Mas para o mundo ele estava ótimo, sempre!</strong> Além de mim e do pai, era complicado as pessoas perceberem o que vivíamos.</p>
@@ -589,7 +590,7 @@
   </main>
   <footer>
     <p>Catarina M. Português</p>
-    <p class="disclaimer"><em>Nota: Este acompanhamento enquadra-se na consultoria parental, pessoal e de organização da vida quotidiana, não substituindo acompanhamento médico, psicológico ou terapêutico especializado quando necessário. Tenho uma rede de contactos que fui construindo ao longo dos anos com médicos e terapeutas de confiança para questões específicas, que te posso facultar caso precises para ti ou para a tua criança.</em></p>
+    <p class="disclaimer"><em>Este acompanhamento enquadra-se na consultoria parental, pessoal e de organização da vida quotidiana, não substituindo acompanhamento médico, psicológico ou terapêutico especializado quando necessário. Tenho uma rede de contactos que fui construindo ao longo dos anos com médicos e terapeutas de confiança para questões específicas, que te posso facultar caso precises para ti ou para a tua criança.</em></p>
   </footer>
   <script>
     (() => {
